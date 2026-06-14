@@ -1,0 +1,5758 @@
+{
+  "33095a48adea12c2": {
+    "cached_at": "2026-06-14T16:18:53.406671+00:00",
+    "lat": -23.5629,
+    "lon": -46.6839,
+    "pois": {
+      "escola": [
+        {
+          "nome": "St. Francis College",
+          "lat": -23.5623746,
+          "lon": -46.6824181,
+          "distancia_m": 162
+        },
+        {
+          "nome": "Centro Britânico",
+          "lat": -23.5626008,
+          "lon": -46.6881195,
+          "distancia_m": 431
+        },
+        {
+          "nome": "E.E Godofredo Furtado",
+          "lat": -23.5593782,
+          "lon": -46.6785903,
+          "distancia_m": 668
+        },
+        {
+          "nome": "E.E Fernão Dias Paes",
+          "lat": -23.5661013,
+          "lon": -46.6896431,
+          "distancia_m": 685
+        },
+        {
+          "nome": "Instituto Goethe",
+          "lat": -23.5559992,
+          "lon": -46.6816769,
+          "distancia_m": 800
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Dia Market",
+          "lat": -23.5633098,
+          "lon": -46.6872121,
+          "distancia_m": 341
+        },
+        {
+          "nome": "Dia",
+          "lat": -23.5600727,
+          "lon": -46.6815553,
+          "distancia_m": 395
+        }
+      ],
+      "metro": [
+        {
+          "nome": "Fradique Coutinho Oeste",
+          "lat": -23.5661156,
+          "lon": -46.6843861,
+          "distancia_m": 361
+        },
+        {
+          "nome": "Fradique Coutinho",
+          "lat": -23.5662284,
+          "lon": -46.6841386,
+          "distancia_m": 371
+        },
+        {
+          "nome": "Fradique Coutinho Leste",
+          "lat": -23.5662935,
+          "lon": -46.6841825,
+          "distancia_m": 378
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Velocity",
+          "lat": -23.5611544,
+          "lon": -46.6823992,
+          "distancia_m": 247
+        },
+        {
+          "nome": "Academia",
+          "lat": -23.5653001,
+          "lon": -46.6848697,
+          "distancia_m": 285
+        },
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5632503,
+          "lon": -46.6868063,
+          "distancia_m": 299
+        },
+        {
+          "nome": "Academia Pinheiros",
+          "lat": -23.5636798,
+          "lon": -46.6889887,
+          "distancia_m": 526
+        },
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5677547,
+          "lon": -46.6877374,
+          "distancia_m": 667
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5625389,
+          "lon": -46.6813717,
+          "distancia_m": 261
+        },
+        {
+          "nome": "Pague Menos",
+          "lat": -23.5631596,
+          "lon": -46.6869591,
+          "distancia_m": 313
+        },
+        {
+          "nome": "Drogasil",
+          "lat": -23.5632595,
+          "lon": -46.6871472,
+          "distancia_m": 333
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5661531,
+          "lon": -46.6846683,
+          "distancia_m": 370
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.563291,
+          "lon": -46.6876382,
+          "distancia_m": 383
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça Mateus Grou",
+          "lat": -23.5616123,
+          "lon": -46.6855489,
+          "distancia_m": 221
+        },
+        {
+          "nome": "Jardim da Executive Tower",
+          "lat": -23.5610401,
+          "lon": -46.6815874,
+          "distancia_m": 314
+        },
+        {
+          "nome": "Parklet",
+          "lat": -23.564771,
+          "lon": -46.6813268,
+          "distancia_m": 335
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5583626,
+          "lon": -46.6814446,
+          "distancia_m": 563
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5591001,
+          "lon": -46.6875687,
+          "distancia_m": 564
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Rua Artur de Azevedo",
+          "lat": -23.5639364,
+          "lon": -46.6839141,
+          "distancia_m": 115
+        },
+        {
+          "nome": "Rua Artur de Azevedo",
+          "lat": -23.5623354,
+          "lon": -46.6812247,
+          "distancia_m": 280
+        },
+        {
+          "nome": "Rua Fradique Coutinho",
+          "lat": -23.5655341,
+          "lon": -46.6848574,
+          "distancia_m": 309
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.564858,
+          "lon": -46.6863804,
+          "distancia_m": 334
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5614522,
+          "lon": -46.6799403,
+          "distancia_m": 435
+        }
+      ]
+    }
+  },
+  "8eaddd62adf91dd3": {
+    "cached_at": "2026-06-14T16:19:18.225173+00:00",
+    "lat": -23.5557,
+    "lon": -46.6896,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Colegio Horizontes",
+          "lat": -23.5549433,
+          "lon": -46.6908196,
+          "distancia_m": 150
+        },
+        {
+          "nome": "Maple Bear Canadian School",
+          "lat": -23.5524289,
+          "lon": -46.6892553,
+          "distancia_m": 365
+        },
+        {
+          "nome": "Colegio Oswald",
+          "lat": -23.5513748,
+          "lon": -46.6917583,
+          "distancia_m": 529
+        },
+        {
+          "nome": "Oswald de Andrade",
+          "lat": -23.5509392,
+          "lon": -46.6911249,
+          "distancia_m": 552
+        },
+        {
+          "nome": "Centro Britânico",
+          "lat": -23.5496971,
+          "lon": -46.6920138,
+          "distancia_m": 711
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Dia",
+          "lat": -23.5531822,
+          "lon": -46.6901237,
+          "distancia_m": 285
+        },
+        {
+          "nome": "Instituto Chão",
+          "lat": -23.556746,
+          "lon": -46.687026,
+          "distancia_m": 287
+        }
+      ],
+      "metro": [],
+      "academia": [
+        {
+          "nome": "Fabrica Escalada",
+          "lat": -23.555998,
+          "lon": -46.6889809,
+          "distancia_m": 71
+        },
+        {
+          "nome": "Fabrica Escalada",
+          "lat": -23.5559828,
+          "lon": -46.6889232,
+          "distancia_m": 76
+        },
+        {
+          "nome": "Oficina de Saúde",
+          "lat": -23.5576542,
+          "lon": -46.6915506,
+          "distancia_m": 295
+        },
+        {
+          "nome": "Academia Aquasport",
+          "lat": -23.5532357,
+          "lon": -46.6908802,
+          "distancia_m": 304
+        },
+        {
+          "nome": "Integra",
+          "lat": -23.554949,
+          "lon": -46.6931156,
+          "distancia_m": 368
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Drogasil",
+          "lat": -23.55497,
+          "lon": -46.6884311,
+          "distancia_m": 144
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5563451,
+          "lon": -46.6909727,
+          "distancia_m": 157
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5551762,
+          "lon": -46.6859982,
+          "distancia_m": 372
+        },
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5599781,
+          "lon": -46.6898225,
+          "distancia_m": 476
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça José Afonso de Almeida",
+          "lat": -23.555804,
+          "lon": -46.6866732,
+          "distancia_m": 299
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5533636,
+          "lon": -46.6916429,
+          "distancia_m": 333
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5567506,
+          "lon": -46.6857161,
+          "distancia_m": 413
+        },
+        {
+          "nome": "Praça Jornalista Roberto Corte Real",
+          "lat": -23.5524651,
+          "lon": -46.6875981,
+          "distancia_m": 414
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5591001,
+          "lon": -46.6875687,
+          "distancia_m": 431
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Rua Simão Álvares",
+          "lat": -23.5591683,
+          "lon": -46.6921227,
+          "distancia_m": 464
+        },
+        {
+          "nome": "Rua Simão Álvares",
+          "lat": -23.5601018,
+          "lon": -46.6914493,
+          "distancia_m": 524
+        },
+        {
+          "nome": "Rua João Moura",
+          "lat": -23.5511278,
+          "lon": -46.6853431,
+          "distancia_m": 668
+        },
+        {
+          "nome": "Rua João Moura",
+          "lat": -23.5513493,
+          "lon": -46.6850606,
+          "distancia_m": 669
+        },
+        {
+          "nome": "Rua João Moura",
+          "lat": -23.5508191,
+          "lon": -46.6857,
+          "distancia_m": 673
+        }
+      ]
+    }
+  },
+  "7572f5bd7617e5c8": {
+    "cached_at": "2026-06-14T16:20:16.678930+00:00",
+    "lat": -23.5551,
+    "lon": -46.66,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Colégio São Luís",
+          "lat": -23.5564399,
+          "lon": -46.6608632,
+          "distancia_m": 173
+        },
+        {
+          "nome": "Wiseup",
+          "lat": -23.5530852,
+          "lon": -46.6592618,
+          "distancia_m": 236
+        },
+        {
+          "nome": "WA Danças",
+          "lat": -23.5552368,
+          "lon": -46.6570294,
+          "distancia_m": 303
+        },
+        {
+          "nome": "Escola",
+          "lat": -23.5562204,
+          "lon": -46.6565251,
+          "distancia_m": 375
+        },
+        {
+          "nome": "FAM Faculdade das Américas",
+          "lat": -23.5535402,
+          "lon": -46.6549614,
+          "distancia_m": 542
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Dia",
+          "lat": -23.5540676,
+          "lon": -46.6612516,
+          "distancia_m": 172
+        },
+        {
+          "nome": "Empório Santa Rita",
+          "lat": -23.5568753,
+          "lon": -46.6607135,
+          "distancia_m": 210
+        },
+        {
+          "nome": "Augusta sacolão e mercado",
+          "lat": -23.5549546,
+          "lon": -46.6567313,
+          "distancia_m": 334
+        },
+        {
+          "nome": "Pão de Açúcar",
+          "lat": -23.5564237,
+          "lon": -46.6636985,
+          "distancia_m": 405
+        },
+        {
+          "nome": "Remax",
+          "lat": -23.5530035,
+          "lon": -46.6565065,
+          "distancia_m": 426
+        }
+      ],
+      "metro": [
+        {
+          "nome": "Metro",
+          "lat": -23.5558486,
+          "lon": -46.6614484,
+          "distancia_m": 169
+        },
+        {
+          "nome": "Paulista - Pernambucanas",
+          "lat": -23.555315,
+          "lon": -46.6619477,
+          "distancia_m": 200
+        },
+        {
+          "nome": "Metrô Paulista",
+          "lat": -23.5552209,
+          "lon": -46.6620835,
+          "distancia_m": 213
+        },
+        {
+          "nome": "Metrô Paulista",
+          "lat": -23.5549109,
+          "lon": -46.6622527,
+          "distancia_m": 231
+        },
+        {
+          "nome": "Metro Consolação",
+          "lat": -23.5574413,
+          "lon": -46.6607549,
+          "distancia_m": 271
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Matrika Yoga",
+          "lat": -23.5557559,
+          "lon": -46.6575487,
+          "distancia_m": 260
+        },
+        {
+          "nome": "Academia",
+          "lat": -23.5527318,
+          "lon": -46.6587743,
+          "distancia_m": 291
+        },
+        {
+          "nome": "Bluefit",
+          "lat": -23.5569621,
+          "lon": -46.6570913,
+          "distancia_m": 362
+        },
+        {
+          "nome": "Mundo Verde",
+          "lat": -23.5587799,
+          "lon": -46.6615855,
+          "distancia_m": 440
+        },
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5538206,
+          "lon": -46.6554899,
+          "distancia_m": 481
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Drug And Drug",
+          "lat": -23.5563638,
+          "lon": -46.6598319,
+          "distancia_m": 142
+        },
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5566214,
+          "lon": -46.6604206,
+          "distancia_m": 175
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5566845,
+          "lon": -46.6613614,
+          "distancia_m": 224
+        },
+        {
+          "nome": "Drogasil",
+          "lat": -23.5563052,
+          "lon": -46.6619012,
+          "distancia_m": 236
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5568624,
+          "lon": -46.6620922,
+          "distancia_m": 290
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça José Molina",
+          "lat": -23.555843,
+          "lon": -46.6638801,
+          "distancia_m": 404
+        },
+        {
+          "nome": "Praça Marechal Cordeiro de Farias",
+          "lat": -23.5547552,
+          "lon": -46.6640262,
+          "distancia_m": 412
+        },
+        {
+          "nome": "Praça Humberto de Campos",
+          "lat": -23.5521891,
+          "lon": -46.6629262,
+          "distancia_m": 440
+        },
+        {
+          "nome": "Praça Raízes do Brasil",
+          "lat": -23.5541382,
+          "lon": -46.6646397,
+          "distancia_m": 485
+        },
+        {
+          "nome": "Praça Raízes do Brasil",
+          "lat": -23.553871,
+          "lon": -46.664692,
+          "distancia_m": 497
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Rua da Consolação",
+          "lat": -23.5555913,
+          "lon": -46.6629419,
+          "distancia_m": 305
+        },
+        {
+          "nome": "Ciclovia Paulista",
+          "lat": -23.5559667,
+          "lon": -46.6628348,
+          "distancia_m": 305
+        },
+        {
+          "nome": "Ciclovia da Avenida Paulista",
+          "lat": -23.5554472,
+          "lon": -46.6631033,
+          "distancia_m": 319
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.556032,
+          "lon": -46.6629841,
+          "distancia_m": 321
+        },
+        {
+          "nome": "Avenida Paulista",
+          "lat": -23.5547987,
+          "lon": -46.6637523,
+          "distancia_m": 384
+        }
+      ]
+    }
+  },
+  "989c5e2aca67d9a3": {
+    "cached_at": "2026-06-14T16:20:45.924524+00:00",
+    "lat": -23.5833,
+    "lon": -46.675,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Escola Nossa Senhora das Graças",
+          "lat": -23.5829887,
+          "lon": -46.6732189,
+          "distancia_m": 185
+        },
+        {
+          "nome": "Escola Estadual Ludovina Credidio Peixoto",
+          "lat": -23.5818499,
+          "lon": -46.6726356,
+          "distancia_m": 290
+        },
+        {
+          "nome": "Escola Lourenço Castanho - Unidade JK",
+          "lat": -23.5857021,
+          "lon": -46.6701723,
+          "distancia_m": 560
+        },
+        {
+          "nome": "Colégio Sagrado Coração de Maria",
+          "lat": -23.5792694,
+          "lon": -46.6788018,
+          "distancia_m": 592
+        },
+        {
+          "nome": "Colegio Domus Sapientiae",
+          "lat": -23.5890012,
+          "lon": -46.6749037,
+          "distancia_m": 634
+        }
+      ],
+      "mercado": [],
+      "metro": [],
+      "academia": [
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5858372,
+          "lon": -46.6792118,
+          "distancia_m": 514
+        },
+        {
+          "nome": "Sett Academia",
+          "lat": -23.5891107,
+          "lon": -46.678887,
+          "distancia_m": 758
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Farmácia São Paulo",
+          "lat": -23.5834659,
+          "lon": -46.6759305,
+          "distancia_m": 97
+        },
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5837837,
+          "lon": -46.6721534,
+          "distancia_m": 295
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça Haya de La Torre",
+          "lat": -23.5853862,
+          "lon": -46.6719681,
+          "distancia_m": 386
+        },
+        {
+          "nome": "Praça Haya de La Torre",
+          "lat": -23.5853066,
+          "lon": -46.6716026,
+          "distancia_m": 412
+        },
+        {
+          "nome": "Praça Haya de La Torre",
+          "lat": -23.5852396,
+          "lon": -46.671284,
+          "distancia_m": 436
+        },
+        {
+          "nome": "Praça Ministro Alfredo Buzaid",
+          "lat": -23.5857395,
+          "lon": -46.6714219,
+          "distancia_m": 454
+        },
+        {
+          "nome": "Praça Dom Gastão Liberal Pinto",
+          "lat": -23.5836769,
+          "lon": -46.6702335,
+          "distancia_m": 488
+        }
+      ],
+      "ciclovia": []
+    }
+  },
+  "6558bfc56408081d": {
+    "cached_at": "2026-06-14T16:21:52.687893+00:00",
+    "lat": -23.5592,
+    "lon": -46.6443,
+    "pois": {
+      "escola": [
+        {
+          "nome": "EMEF Celso Leite Ribeiro Filho",
+          "lat": -23.5572587,
+          "lon": -46.64172,
+          "distancia_m": 340
+        },
+        {
+          "nome": "Escola",
+          "lat": -23.5558702,
+          "lon": -46.6464216,
+          "distancia_m": 429
+        },
+        {
+          "nome": "Colégio J. R. Passalacqua",
+          "lat": -23.5547971,
+          "lon": -46.6452702,
+          "distancia_m": 499
+        },
+        {
+          "nome": "Escola Pro-tec",
+          "lat": -23.5574843,
+          "lon": -46.6390903,
+          "distancia_m": 564
+        },
+        {
+          "nome": "ETAPA - São Joaquim",
+          "lat": -23.561764,
+          "lon": -46.6390076,
+          "distancia_m": 610
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Extra Supermercado",
+          "lat": -23.5577098,
+          "lon": -46.6400676,
+          "distancia_m": 462
+        }
+      ],
+      "metro": [
+        {
+          "nome": "Metro",
+          "lat": -23.5617926,
+          "lon": -46.6388494,
+          "distancia_m": 626
+        },
+        {
+          "nome": "São Joaquim",
+          "lat": -23.5615965,
+          "lon": -46.6386084,
+          "distancia_m": 638
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.5618309,
+          "lon": -46.6384965,
+          "distancia_m": 660
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5604894,
+          "lon": -46.6384415,
+          "distancia_m": 614
+        },
+        {
+          "nome": "Blue Fit",
+          "lat": -23.5590082,
+          "lon": -46.637662,
+          "distancia_m": 677
+        },
+        {
+          "nome": "Target Fit Club",
+          "lat": -23.5550567,
+          "lon": -46.6390273,
+          "distancia_m": 708
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Farmácia Tabajara",
+          "lat": -23.5627888,
+          "lon": -46.6455723,
+          "distancia_m": 420
+        },
+        {
+          "nome": "Drogasil",
+          "lat": -23.5569123,
+          "lon": -46.640128,
+          "distancia_m": 496
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça Dom Orione",
+          "lat": -23.5602067,
+          "lon": -46.6457762,
+          "distancia_m": 188
+        },
+        {
+          "nome": "Praça dos Franceses",
+          "lat": -23.5622593,
+          "lon": -46.6481246,
+          "distancia_m": 517
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5588175,
+          "lon": -46.6391346,
+          "distancia_m": 528
+        },
+        {
+          "nome": "Praça Pérola Byington",
+          "lat": -23.555846,
+          "lon": -46.6398513,
+          "distancia_m": 587
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5586689,
+          "lon": -46.6501327,
+          "distancia_m": 597
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Rua Rui Barbosa",
+          "lat": -23.5593584,
+          "lon": -46.6453004,
+          "distancia_m": 103
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5588538,
+          "lon": -46.6452417,
+          "distancia_m": 103
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5587428,
+          "lon": -46.6452505,
+          "distancia_m": 109
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5588569,
+          "lon": -46.6453131,
+          "distancia_m": 110
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.558751,
+          "lon": -46.6452841,
+          "distancia_m": 112
+        }
+      ]
+    }
+  },
+  "d0122a1760eec4d1": {
+    "cached_at": "2026-06-14T16:22:19.085741+00:00",
+    "lat": -23.5467,
+    "lon": -46.6592,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Escola Panamericana",
+          "lat": -23.5489826,
+          "lon": -46.6597054,
+          "distancia_m": 259
+        },
+        {
+          "nome": "Anglo Sergipe",
+          "lat": -23.549669,
+          "lon": -46.6546758,
+          "distancia_m": 567
+        },
+        {
+          "nome": "Colégio Sion",
+          "lat": -23.5416814,
+          "lon": -46.6605277,
+          "distancia_m": 574
+        },
+        {
+          "nome": "Escola Paulista da Magistratura",
+          "lat": -23.5510619,
+          "lon": -46.6547457,
+          "distancia_m": 664
+        },
+        {
+          "nome": "Colégio Rio Branco",
+          "lat": -23.5405691,
+          "lon": -46.6603777,
+          "distancia_m": 692
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Empório Zilanna",
+          "lat": -23.5486294,
+          "lon": -46.6553321,
+          "distancia_m": 449
+        }
+      ],
+      "metro": [
+        {
+          "nome": "Metro",
+          "lat": -23.5486553,
+          "lon": -46.6524606,
+          "distancia_m": 721
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.548777,
+          "lon": -46.652287,
+          "distancia_m": 742
+        },
+        {
+          "nome": "Higienópolis-Mackenzie",
+          "lat": -23.5489592,
+          "lon": -46.6523049,
+          "distancia_m": 746
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.5491309,
+          "lon": -46.6521564,
+          "distancia_m": 767
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Velocity",
+          "lat": -23.5437754,
+          "lon": -46.6604502,
+          "distancia_m": 349
+        },
+        {
+          "nome": "Academia",
+          "lat": -23.5527318,
+          "lon": -46.6587743,
+          "distancia_m": 672
+        },
+        {
+          "nome": "Meister Pilates",
+          "lat": -23.5396325,
+          "lon": -46.6579143,
+          "distancia_m": 797
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Pague Menos",
+          "lat": -23.5479103,
+          "lon": -46.6592003,
+          "distancia_m": 135
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5455576,
+          "lon": -46.6574324,
+          "distancia_m": 220
+        },
+        {
+          "nome": "Drogasil",
+          "lat": -23.548752,
+          "lon": -46.6594537,
+          "distancia_m": 230
+        },
+        {
+          "nome": "Drogasil",
+          "lat": -23.5449967,
+          "lon": -46.6570416,
+          "distancia_m": 290
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.544086,
+          "lon": -46.6604281,
+          "distancia_m": 316
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Parque Buenos Aires",
+          "lat": -23.5455424,
+          "lon": -46.6586811,
+          "distancia_m": 139
+        },
+        {
+          "nome": "Praça Villaboim",
+          "lat": -23.5443482,
+          "lon": -46.6606082,
+          "distancia_m": 298
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5483962,
+          "lon": -46.6622117,
+          "distancia_m": 360
+        },
+        {
+          "nome": "Praça Vitor del Mazo",
+          "lat": -23.54974,
+          "lon": -46.657783,
+          "distancia_m": 368
+        },
+        {
+          "nome": "Praça Antônio Martins Pinto",
+          "lat": -23.5461195,
+          "lon": -46.662826,
+          "distancia_m": 375
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Praça Vilaboim",
+          "lat": -23.5445348,
+          "lon": -46.6605455,
+          "distancia_m": 277
+        },
+        {
+          "nome": "Rua Armando Penteado",
+          "lat": -23.5455507,
+          "lon": -46.6621684,
+          "distancia_m": 328
+        },
+        {
+          "nome": "Rua Armando Penteado",
+          "lat": -23.5461513,
+          "lon": -46.6627981,
+          "distancia_m": 372
+        },
+        {
+          "nome": "Rua Goiás",
+          "lat": -23.5495198,
+          "lon": -46.6620597,
+          "distancia_m": 428
+        },
+        {
+          "nome": "Rua Itaquera",
+          "lat": -23.5496763,
+          "lon": -46.6619991,
+          "distancia_m": 437
+        }
+      ]
+    }
+  },
+  "f4f912e434e948c5": {
+    "cached_at": "2026-06-14T16:22:56.663955+00:00",
+    "lat": -23.6236,
+    "lon": -46.6993,
+    "pois": {
+      "escola": [],
+      "mercado": [],
+      "metro": [
+        {
+          "nome": "Morumbi",
+          "lat": -23.6215931,
+          "lon": -46.7016426,
+          "distancia_m": 327
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Academia",
+          "lat": -23.6303952,
+          "lon": -46.6996203,
+          "distancia_m": 756
+        }
+      ],
+      "farmacia": [],
+      "parque": [
+        {
+          "nome": "Praça Rochaverá",
+          "lat": -23.6231308,
+          "lon": -46.7001069,
+          "distancia_m": 97
+        },
+        {
+          "nome": "Praça do Morumbi Shopping",
+          "lat": -23.6246292,
+          "lon": -46.6987313,
+          "distancia_m": 128
+        },
+        {
+          "nome": "Praça Rochaverá",
+          "lat": -23.6240211,
+          "lon": -46.7005357,
+          "distancia_m": 134
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.6242644,
+          "lon": -46.7007308,
+          "distancia_m": 163
+        },
+        {
+          "nome": "Praça Rochaverá",
+          "lat": -23.6231011,
+          "lon": -46.7008675,
+          "distancia_m": 169
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Ciclovia Avenida Doutor Chucri Zaidan",
+          "lat": -23.6216686,
+          "lon": -46.6989007,
+          "distancia_m": 219
+        },
+        {
+          "nome": "Ciclovia Avenida Chucri Zaidan",
+          "lat": -23.6249102,
+          "lon": -46.7015557,
+          "distancia_m": 272
+        },
+        {
+          "nome": "Ciclovia Avenida Doutor Chucri Zaidan",
+          "lat": -23.6203439,
+          "lon": -46.6983247,
+          "distancia_m": 375
+        },
+        {
+          "nome": "Ciclovia Avenida Cecília Lottenberg",
+          "lat": -23.6267965,
+          "lon": -46.7046321,
+          "distancia_m": 649
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.6263687,
+          "lon": -46.7056233,
+          "distancia_m": 714
+        }
+      ]
+    }
+  },
+  "524456a57798a389": {
+    "cached_at": "2026-06-14T16:23:24.448818+00:00",
+    "lat": -23.5712,
+    "lon": -46.6562,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Escola Kumon",
+          "lat": -23.5712647,
+          "lon": -46.6561862,
+          "distancia_m": 7
+        },
+        {
+          "nome": "Colégio Winnicott",
+          "lat": -23.5701355,
+          "lon": -46.6571707,
+          "distancia_m": 154
+        },
+        {
+          "nome": "Escola Dom Ratinho",
+          "lat": -23.5727588,
+          "lon": -46.6577123,
+          "distancia_m": 232
+        },
+        {
+          "nome": "Escola Pipoquinha",
+          "lat": -23.5707203,
+          "lon": -46.6527579,
+          "distancia_m": 355
+        },
+        {
+          "nome": "Escola",
+          "lat": -23.5701382,
+          "lon": -46.6604211,
+          "distancia_m": 446
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Carrefour",
+          "lat": -23.5703545,
+          "lon": -46.660934,
+          "distancia_m": 492
+        }
+      ],
+      "metro": [],
+      "academia": [
+        {
+          "nome": "Studio de Personal Trainer Rachel de Gouvêa",
+          "lat": -23.5674919,
+          "lon": -46.6545983,
+          "distancia_m": 443
+        },
+        {
+          "nome": "Action 360º",
+          "lat": -23.565806,
+          "lon": -46.6534448,
+          "distancia_m": 662
+        },
+        {
+          "nome": "Top Form Academia",
+          "lat": -23.5678637,
+          "lon": -46.6620233,
+          "distancia_m": 700
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Drogaria Tio Luiz",
+          "lat": -23.5704075,
+          "lon": -46.6554145,
+          "distancia_m": 119
+        },
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5718695,
+          "lon": -46.6572215,
+          "distancia_m": 128
+        },
+        {
+          "nome": "Drogasil",
+          "lat": -23.5699646,
+          "lon": -46.6574581,
+          "distancia_m": 188
+        },
+        {
+          "nome": "Farmácio Orthomolecular",
+          "lat": -23.5718417,
+          "lon": -46.6539957,
+          "distancia_m": 236
+        },
+        {
+          "nome": "Drogaria Extra",
+          "lat": -23.5738465,
+          "lon": -46.6553147,
+          "distancia_m": 308
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça José Munia",
+          "lat": -23.5743977,
+          "lon": -46.6588647,
+          "distancia_m": 447
+        },
+        {
+          "nome": "Praça Vera Portella Trabulsi (Praça da Jaú)",
+          "lat": -23.5694113,
+          "lon": -46.6514934,
+          "distancia_m": 519
+        },
+        {
+          "nome": "Praça Reynaldo Porchat de Assis",
+          "lat": -23.5724679,
+          "lon": -46.6619934,
+          "distancia_m": 607
+        },
+        {
+          "nome": "Praça Reynaldo Porchat de Assis",
+          "lat": -23.5722557,
+          "lon": -46.6622234,
+          "distancia_m": 625
+        },
+        {
+          "nome": "Praça Reynaldo Porchat de Assis",
+          "lat": -23.5727361,
+          "lon": -46.6621249,
+          "distancia_m": 628
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Rua Honduras",
+          "lat": -23.5752248,
+          "lon": -46.6618294,
+          "distancia_m": 728
+        },
+        {
+          "nome": "Ciclovia da Avenida Paulista",
+          "lat": -23.5634699,
+          "lon": -46.6536218,
+          "distancia_m": 899
+        }
+      ]
+    }
+  },
+  "b79f19c5d2817184": {
+    "cached_at": "2026-06-14T16:24:21.091280+00:00",
+    "lat": -23.5591,
+    "lon": -46.6939,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Colegio Palmares",
+          "lat": -23.5603174,
+          "lon": -46.6953431,
+          "distancia_m": 200
+        },
+        {
+          "nome": "Escola",
+          "lat": -23.5576041,
+          "lon": -46.697858,
+          "distancia_m": 436
+        },
+        {
+          "nome": "Colegio Horizontes",
+          "lat": -23.5549433,
+          "lon": -46.6908196,
+          "distancia_m": 559
+        },
+        {
+          "nome": "Escola Estadual Alfredo Bresser",
+          "lat": -23.5648113,
+          "lon": -46.6960037,
+          "distancia_m": 670
+        },
+        {
+          "nome": "Centro Britânico",
+          "lat": -23.5626008,
+          "lon": -46.6881195,
+          "distancia_m": 706
+        }
+      ],
+      "mercado": [],
+      "metro": [],
+      "academia": [
+        {
+          "nome": "Oficina de Saúde",
+          "lat": -23.5576542,
+          "lon": -46.6915506,
+          "distancia_m": 288
+        },
+        {
+          "nome": "Canto do Corpo",
+          "lat": -23.5612721,
+          "lon": -46.6977788,
+          "distancia_m": 463
+        },
+        {
+          "nome": "Integra",
+          "lat": -23.554949,
+          "lon": -46.6931156,
+          "distancia_m": 468
+        },
+        {
+          "nome": "Sou Treino Coletivo",
+          "lat": -23.563223,
+          "lon": -46.6919823,
+          "distancia_m": 498
+        },
+        {
+          "nome": "Fabrica Escalada",
+          "lat": -23.555998,
+          "lon": -46.6889809,
+          "distancia_m": 609
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Formularium",
+          "lat": -23.5616833,
+          "lon": -46.6930816,
+          "distancia_m": 299
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5618497,
+          "lon": -46.6924125,
+          "distancia_m": 341
+        },
+        {
+          "nome": "Raia",
+          "lat": -23.5586416,
+          "lon": -46.6976735,
+          "distancia_m": 388
+        },
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5599781,
+          "lon": -46.6898225,
+          "distancia_m": 427
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5563451,
+          "lon": -46.6909727,
+          "distancia_m": 428
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça Doutor Luiz Carlos de Toledo",
+          "lat": -23.5597856,
+          "lon": -46.6942501,
+          "distancia_m": 84
+        },
+        {
+          "nome": "Praça Senador Lineu Prestes",
+          "lat": -23.5587898,
+          "lon": -46.6924118,
+          "distancia_m": 156
+        },
+        {
+          "nome": "Praça Professor Resende Puech",
+          "lat": -23.559242,
+          "lon": -46.6962004,
+          "distancia_m": 235
+        },
+        {
+          "nome": "Praça Reverendo João Yasoji Ito",
+          "lat": -23.5616962,
+          "lon": -46.694444,
+          "distancia_m": 294
+        },
+        {
+          "nome": "Praça André Baldin de Souza",
+          "lat": -23.5569766,
+          "lon": -46.6957154,
+          "distancia_m": 300
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Rua Simão Álvares",
+          "lat": -23.5591683,
+          "lon": -46.6921227,
+          "distancia_m": 181
+        },
+        {
+          "nome": "Rua Simão Álvares",
+          "lat": -23.5601018,
+          "lon": -46.6914493,
+          "distancia_m": 274
+        },
+        {
+          "nome": "Ciclovia da Avenida Faria Lima",
+          "lat": -23.5636202,
+          "lon": -46.6947543,
+          "distancia_m": 510
+        },
+        {
+          "nome": "Ciclovia da Avenida Pedroso de Morais",
+          "lat": -23.5584739,
+          "lon": -46.6988976,
+          "distancia_m": 514
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5586666,
+          "lon": -46.6989323,
+          "distancia_m": 515
+        }
+      ]
+    }
+  },
+  "722133fa805573eb": {
+    "cached_at": "2026-06-14T16:30:49.965792+00:00",
+    "lat": -23.6001,
+    "lon": -46.6634,
+    "pois": {
+      "escola": [
+        {
+          "nome": "EMEI Dona Anita Costa",
+          "lat": -23.601809,
+          "lon": -46.6581652,
+          "distancia_m": 566
+        },
+        {
+          "nome": "Escola Estadual Cesar Martinez",
+          "lat": -23.601476,
+          "lon": -46.6578504,
+          "distancia_m": 586
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Mambo",
+          "lat": -23.5996534,
+          "lon": -46.6655579,
+          "distancia_m": 225
+        }
+      ],
+      "metro": [
+        {
+          "nome": "Metro",
+          "lat": -23.6031356,
+          "lon": -46.6623165,
+          "distancia_m": 355
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.6035245,
+          "lon": -46.6617987,
+          "distancia_m": 414
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Smart Fit",
+          "lat": -23.6011317,
+          "lon": -46.6654699,
+          "distancia_m": 240
+        },
+        {
+          "nome": "Selfit",
+          "lat": -23.603991,
+          "lon": -46.6642556,
+          "distancia_m": 441
+        },
+        {
+          "nome": "Aura Pilates",
+          "lat": -23.6010771,
+          "lon": -46.6695581,
+          "distancia_m": 637
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Pague Menos",
+          "lat": -23.6025028,
+          "lon": -46.6642528,
+          "distancia_m": 281
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.6021624,
+          "lon": -46.6613191,
+          "distancia_m": 312
+        },
+        {
+          "nome": "Drogasil",
+          "lat": -23.6029711,
+          "lon": -46.6637289,
+          "distancia_m": 321
+        },
+        {
+          "nome": "Droga Raia",
+          "lat": -23.6009285,
+          "lon": -46.6668474,
+          "distancia_m": 363
+        },
+        {
+          "nome": "Drogaria Sao Paulo",
+          "lat": -23.5997925,
+          "lon": -46.6682879,
+          "distancia_m": 499
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça João do Pulo",
+          "lat": -23.5976381,
+          "lon": -46.6650917,
+          "distancia_m": 324
+        },
+        {
+          "nome": "Praça do Pombo",
+          "lat": -23.603788,
+          "lon": -46.6627213,
+          "distancia_m": 416
+        },
+        {
+          "nome": "Praça Nossa Senhora Aparecida",
+          "lat": -23.6032868,
+          "lon": -46.6610296,
+          "distancia_m": 429
+        },
+        {
+          "nome": "Praça do Pombo",
+          "lat": -23.6040417,
+          "lon": -46.6629588,
+          "distancia_m": 441
+        },
+        {
+          "nome": "Praça Renato Ynama",
+          "lat": -23.5960862,
+          "lon": -46.6634892,
+          "distancia_m": 446
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Ciclovia Inhambú",
+          "lat": -23.5968794,
+          "lon": -46.6658389,
+          "distancia_m": 436
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.6000792,
+          "lon": -46.6588953,
+          "distancia_m": 459
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.6001628,
+          "lon": -46.658778,
+          "distancia_m": 471
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.6001076,
+          "lon": -46.6587277,
+          "distancia_m": 476
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.6000612,
+          "lon": -46.658649,
+          "distancia_m": 484
+        }
+      ]
+    }
+  },
+  "de5868409e65a67e": {
+    "cached_at": "2026-06-14T16:31:17.482627+00:00",
+    "lat": -23.526,
+    "lon": -46.7057,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Escola Estadual Pereira Barreto",
+          "lat": -23.5248185,
+          "lon": -46.7053139,
+          "distancia_m": 137
+        },
+        {
+          "nome": "Colégio Módulo",
+          "lat": -23.5284995,
+          "lon": -46.703129,
+          "distancia_m": 382
+        },
+        {
+          "nome": "Escola Estadual Anhanguera",
+          "lat": -23.5216696,
+          "lon": -46.7057354,
+          "distancia_m": 482
+        },
+        {
+          "nome": "E.E Romeu de Moraes",
+          "lat": -23.5316793,
+          "lon": -46.7040577,
+          "distancia_m": 653
+        }
+      ],
+      "mercado": [],
+      "metro": [],
+      "academia": [
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5250431,
+          "lon": -46.7018605,
+          "distancia_m": 406
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Pharmasol",
+          "lat": -23.5258207,
+          "lon": -46.7068999,
+          "distancia_m": 124
+        },
+        {
+          "nome": "Farma&Cia",
+          "lat": -23.5281379,
+          "lon": -46.7046143,
+          "distancia_m": 262
+        },
+        {
+          "nome": "Farma Civica",
+          "lat": -23.5277954,
+          "lon": -46.7039368,
+          "distancia_m": 269
+        },
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5281698,
+          "lon": -46.7042764,
+          "distancia_m": 282
+        },
+        {
+          "nome": "Farmacia Carrefour",
+          "lat": -23.5234627,
+          "lon": -46.7044619,
+          "distancia_m": 309
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça Martinho de Barros",
+          "lat": -23.5255445,
+          "lon": -46.7068407,
+          "distancia_m": 127
+        },
+        {
+          "nome": "Praça Professor José Azevedo Antunes",
+          "lat": -23.5242735,
+          "lon": -46.7056064,
+          "distancia_m": 192
+        },
+        {
+          "nome": "Praça São Crispim",
+          "lat": -23.5281079,
+          "lon": -46.7054884,
+          "distancia_m": 235
+        },
+        {
+          "nome": "Praça Professora Jacyra do Carmo Curado",
+          "lat": -23.5236053,
+          "lon": -46.7045206,
+          "distancia_m": 292
+        },
+        {
+          "nome": "Praça Cívica",
+          "lat": -23.5279711,
+          "lon": -46.7036296,
+          "distancia_m": 304
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5254341,
+          "lon": -46.7064806,
+          "distancia_m": 101
+        },
+        {
+          "nome": "Rua Coriolano",
+          "lat": -23.5254907,
+          "lon": -46.7046876,
+          "distancia_m": 118
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5255091,
+          "lon": -46.7067251,
+          "distancia_m": 118
+        },
+        {
+          "nome": "Rua Coriolano",
+          "lat": -23.52577,
+          "lon": -46.7025669,
+          "distancia_m": 320
+        },
+        {
+          "nome": "Rua Coriolano",
+          "lat": -23.5258691,
+          "lon": -46.7013544,
+          "distancia_m": 443
+        }
+      ]
+    }
+  },
+  "55b064ff938c732a": {
+    "cached_at": "2026-06-14T17:19:10.258212+00:00",
+    "lat": -23.5629,
+    "lon": -46.6839,
+    "pois": {
+      "escola": [
+        {
+          "nome": "St. Francis College",
+          "lat": -23.5623746,
+          "lon": -46.6824181,
+          "distancia_m": 162
+        },
+        {
+          "nome": "Centro Britânico",
+          "lat": -23.5626008,
+          "lon": -46.6881195,
+          "distancia_m": 431
+        },
+        {
+          "nome": "E.E Godofredo Furtado",
+          "lat": -23.5593782,
+          "lon": -46.6785903,
+          "distancia_m": 668
+        },
+        {
+          "nome": "E.E Fernão Dias Paes",
+          "lat": -23.5661013,
+          "lon": -46.6896431,
+          "distancia_m": 685
+        },
+        {
+          "nome": "Instituto Goethe",
+          "lat": -23.5559992,
+          "lon": -46.6816769,
+          "distancia_m": 800
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Dia Market",
+          "lat": -23.5633098,
+          "lon": -46.6872121,
+          "distancia_m": 341
+        },
+        {
+          "nome": "Dia",
+          "lat": -23.5600727,
+          "lon": -46.6815553,
+          "distancia_m": 395
+        }
+      ],
+      "metro": [
+        {
+          "nome": "Fradique Coutinho Oeste",
+          "lat": -23.5661156,
+          "lon": -46.6843861,
+          "distancia_m": 361
+        },
+        {
+          "nome": "Fradique Coutinho",
+          "lat": -23.5662284,
+          "lon": -46.6841386,
+          "distancia_m": 371
+        },
+        {
+          "nome": "Fradique Coutinho Leste",
+          "lat": -23.5662935,
+          "lon": -46.6841825,
+          "distancia_m": 378
+        },
+        {
+          "nome": "Faria Lima",
+          "lat": -23.5668994,
+          "lon": -46.6934492,
+          "distancia_m": 1070
+        },
+        {
+          "nome": "Faria Lima",
+          "lat": -23.5672551,
+          "lon": -46.6939585,
+          "distancia_m": 1134
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Velocity",
+          "lat": -23.5611544,
+          "lon": -46.6823992,
+          "distancia_m": 247
+        },
+        {
+          "nome": "Academia",
+          "lat": -23.5653001,
+          "lon": -46.6848697,
+          "distancia_m": 285
+        },
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5632503,
+          "lon": -46.6868063,
+          "distancia_m": 299
+        },
+        {
+          "nome": "Academia Pinheiros",
+          "lat": -23.5636798,
+          "lon": -46.6889887,
+          "distancia_m": 526
+        },
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5677547,
+          "lon": -46.6877374,
+          "distancia_m": 667
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5625389,
+          "lon": -46.6813717,
+          "distancia_m": 261
+        },
+        {
+          "nome": "Pague Menos",
+          "lat": -23.5631596,
+          "lon": -46.6869591,
+          "distancia_m": 313
+        },
+        {
+          "nome": "Drogasil",
+          "lat": -23.5632595,
+          "lon": -46.6871472,
+          "distancia_m": 333
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5661531,
+          "lon": -46.6846683,
+          "distancia_m": 370
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.563291,
+          "lon": -46.6876382,
+          "distancia_m": 383
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça Mateus Grou",
+          "lat": -23.5616123,
+          "lon": -46.6855489,
+          "distancia_m": 221
+        },
+        {
+          "nome": "Jardim da Executive Tower",
+          "lat": -23.5610401,
+          "lon": -46.6815874,
+          "distancia_m": 314
+        },
+        {
+          "nome": "Parklet",
+          "lat": -23.564771,
+          "lon": -46.6813268,
+          "distancia_m": 335
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5583626,
+          "lon": -46.6814446,
+          "distancia_m": 563
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5591001,
+          "lon": -46.6875687,
+          "distancia_m": 564
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Rua Artur de Azevedo",
+          "lat": -23.5639364,
+          "lon": -46.6839141,
+          "distancia_m": 115
+        },
+        {
+          "nome": "Rua Artur de Azevedo",
+          "lat": -23.5623354,
+          "lon": -46.6812247,
+          "distancia_m": 280
+        },
+        {
+          "nome": "Rua Fradique Coutinho",
+          "lat": -23.5655341,
+          "lon": -46.6848574,
+          "distancia_m": 309
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.564858,
+          "lon": -46.6863804,
+          "distancia_m": 334
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5614522,
+          "lon": -46.6799403,
+          "distancia_m": 435
+        }
+      ]
+    }
+  },
+  "d405d704ec73dd32": {
+    "cached_at": "2026-06-14T17:19:46.842292+00:00",
+    "lat": -23.5557,
+    "lon": -46.6896,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Colegio Horizontes",
+          "lat": -23.5549433,
+          "lon": -46.6908196,
+          "distancia_m": 150
+        },
+        {
+          "nome": "Maple Bear Canadian School",
+          "lat": -23.5524289,
+          "lon": -46.6892553,
+          "distancia_m": 365
+        },
+        {
+          "nome": "Colegio Oswald",
+          "lat": -23.5513748,
+          "lon": -46.6917583,
+          "distancia_m": 529
+        },
+        {
+          "nome": "Oswald de Andrade",
+          "lat": -23.5509392,
+          "lon": -46.6911249,
+          "distancia_m": 552
+        },
+        {
+          "nome": "Centro Britânico",
+          "lat": -23.5496971,
+          "lon": -46.6920138,
+          "distancia_m": 711
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Dia",
+          "lat": -23.5531822,
+          "lon": -46.6901237,
+          "distancia_m": 285
+        },
+        {
+          "nome": "Instituto Chão",
+          "lat": -23.556746,
+          "lon": -46.687026,
+          "distancia_m": 287
+        }
+      ],
+      "metro": [
+        {
+          "nome": "Metro",
+          "lat": -23.5468427,
+          "lon": -46.6907841,
+          "distancia_m": 992
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.5464503,
+          "lon": -46.6904677,
+          "distancia_m": 1032
+        },
+        {
+          "nome": "Vila Madalena",
+          "lat": -23.5464956,
+          "lon": -46.6911243,
+          "distancia_m": 1035
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Fabrica Escalada",
+          "lat": -23.555998,
+          "lon": -46.6889809,
+          "distancia_m": 71
+        },
+        {
+          "nome": "Fabrica Escalada",
+          "lat": -23.5559828,
+          "lon": -46.6889232,
+          "distancia_m": 76
+        },
+        {
+          "nome": "Oficina de Saúde",
+          "lat": -23.5576542,
+          "lon": -46.6915506,
+          "distancia_m": 295
+        },
+        {
+          "nome": "Academia Aquasport",
+          "lat": -23.5532357,
+          "lon": -46.6908802,
+          "distancia_m": 304
+        },
+        {
+          "nome": "Integra",
+          "lat": -23.554949,
+          "lon": -46.6931156,
+          "distancia_m": 368
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Drogasil",
+          "lat": -23.55497,
+          "lon": -46.6884311,
+          "distancia_m": 144
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5563451,
+          "lon": -46.6909727,
+          "distancia_m": 157
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5551762,
+          "lon": -46.6859982,
+          "distancia_m": 372
+        },
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5599781,
+          "lon": -46.6898225,
+          "distancia_m": 476
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça José Afonso de Almeida",
+          "lat": -23.555804,
+          "lon": -46.6866732,
+          "distancia_m": 299
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5533636,
+          "lon": -46.6916429,
+          "distancia_m": 333
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5567506,
+          "lon": -46.6857161,
+          "distancia_m": 413
+        },
+        {
+          "nome": "Praça Jornalista Roberto Corte Real",
+          "lat": -23.5524651,
+          "lon": -46.6875981,
+          "distancia_m": 414
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5591001,
+          "lon": -46.6875687,
+          "distancia_m": 431
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Rua Simão Álvares",
+          "lat": -23.5591683,
+          "lon": -46.6921227,
+          "distancia_m": 464
+        },
+        {
+          "nome": "Rua Simão Álvares",
+          "lat": -23.5601018,
+          "lon": -46.6914493,
+          "distancia_m": 524
+        },
+        {
+          "nome": "Rua João Moura",
+          "lat": -23.5511278,
+          "lon": -46.6853431,
+          "distancia_m": 668
+        },
+        {
+          "nome": "Rua João Moura",
+          "lat": -23.5513493,
+          "lon": -46.6850606,
+          "distancia_m": 669
+        },
+        {
+          "nome": "Rua João Moura",
+          "lat": -23.5508191,
+          "lon": -46.6857,
+          "distancia_m": 673
+        }
+      ]
+    }
+  },
+  "ea7151824e469888": {
+    "cached_at": "2026-06-14T17:20:09.788764+00:00",
+    "lat": -23.5359,
+    "lon": -46.6688,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Colégio Pentagono",
+          "lat": -23.5412153,
+          "lon": -46.6696748,
+          "distancia_m": 598
+        },
+        {
+          "nome": "Colegio Olga Ferraz",
+          "lat": -23.530627,
+          "lon": -46.6672413,
+          "distancia_m": 607
+        },
+        {
+          "nome": "Colegio Caminhando",
+          "lat": -23.5316603,
+          "lon": -46.6627113,
+          "distancia_m": 779
+        },
+        {
+          "nome": "Escola Estadual Pedro II",
+          "lat": -23.5305434,
+          "lon": -46.6632022,
+          "distancia_m": 825
+        },
+        {
+          "nome": "Gara School",
+          "lat": -23.5380624,
+          "lon": -46.6769194,
+          "distancia_m": 862
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Dia",
+          "lat": -23.5327698,
+          "lon": -46.6645396,
+          "distancia_m": 557
+        }
+      ],
+      "metro": [
+        {
+          "nome": "Palmeiras - Barra Funda",
+          "lat": -23.5259743,
+          "lon": -46.6674683,
+          "distancia_m": 1112
+        },
+        {
+          "nome": "Palmeiras-Barra Funda",
+          "lat": -23.5254616,
+          "lon": -46.6675134,
+          "distancia_m": 1168
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Full time Academia de Ginástica",
+          "lat": -23.5352937,
+          "lon": -46.6708836,
+          "distancia_m": 223
+        },
+        {
+          "nome": "Bluefit",
+          "lat": -23.5355208,
+          "lon": -46.6650522,
+          "distancia_m": 384
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Panvel",
+          "lat": -23.5363891,
+          "lon": -46.6692936,
+          "distancia_m": 74
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5357117,
+          "lon": -46.6669254,
+          "distancia_m": 192
+        },
+        {
+          "nome": "Farma e cia",
+          "lat": -23.5375572,
+          "lon": -46.6681637,
+          "distancia_m": 195
+        },
+        {
+          "nome": "Turiassú",
+          "lat": -23.5331348,
+          "lon": -46.6690606,
+          "distancia_m": 309
+        },
+        {
+          "nome": "Drogasil",
+          "lat": -23.5347343,
+          "lon": -46.6716659,
+          "distancia_m": 320
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça Victor Horta",
+          "lat": -23.5340879,
+          "lon": -46.6687083,
+          "distancia_m": 202
+        },
+        {
+          "nome": "Praça Guimarães Moreira",
+          "lat": -23.5394144,
+          "lon": -46.6681271,
+          "distancia_m": 397
+        },
+        {
+          "nome": "Praça Golda Meir",
+          "lat": -23.5393929,
+          "lon": -46.6648546,
+          "distancia_m": 559
+        },
+        {
+          "nome": "Praça República Eslováquia",
+          "lat": -23.540357,
+          "lon": -46.6660526,
+          "distancia_m": 569
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5360308,
+          "lon": -46.674441,
+          "distancia_m": 575
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5358181,
+          "lon": -46.6703103,
+          "distancia_m": 154
+        },
+        {
+          "nome": "Rua Ministro Godói",
+          "lat": -23.5350289,
+          "lon": -46.6702753,
+          "distancia_m": 179
+        },
+        {
+          "nome": "Rua João Ramalho",
+          "lat": -23.5368516,
+          "lon": -46.6715813,
+          "distancia_m": 303
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5328326,
+          "lon": -46.6686203,
+          "distancia_m": 342
+        },
+        {
+          "nome": "Rua João Ramalho",
+          "lat": -23.5363283,
+          "lon": -46.6723582,
+          "distancia_m": 366
+        }
+      ]
+    }
+  },
+  "5ba1cf98742b5eda": {
+    "cached_at": "2026-06-14T17:21:20.410043+00:00",
+    "lat": -23.6001,
+    "lon": -46.6634,
+    "pois": {
+      "escola": [
+        {
+          "nome": "EMEI Dona Anita Costa",
+          "lat": -23.601809,
+          "lon": -46.6581652,
+          "distancia_m": 566
+        },
+        {
+          "nome": "Escola Estadual Cesar Martinez",
+          "lat": -23.601476,
+          "lon": -46.6578504,
+          "distancia_m": 586
+        },
+        {
+          "nome": "Colégio Internacional Ítalo Brasileiro",
+          "lat": -23.6080623,
+          "lon": -46.6607743,
+          "distancia_m": 925
+        },
+        {
+          "nome": "HappyCode",
+          "lat": -23.6042278,
+          "lon": -46.6713784,
+          "distancia_m": 934
+        },
+        {
+          "nome": "Compa Colégio de Maria",
+          "lat": -23.5957031,
+          "lon": -46.6718507,
+          "distancia_m": 990
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Mambo",
+          "lat": -23.5996534,
+          "lon": -46.6655579,
+          "distancia_m": 225
+        }
+      ],
+      "metro": [
+        {
+          "nome": "Metro",
+          "lat": -23.6031356,
+          "lon": -46.6623165,
+          "distancia_m": 355
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.6035245,
+          "lon": -46.6617987,
+          "distancia_m": 414
+        },
+        {
+          "nome": "AACD - Servidor",
+          "lat": -23.5978309,
+          "lon": -46.6524837,
+          "distancia_m": 1141
+        },
+        {
+          "nome": "AACD - Servidor",
+          "lat": -23.5975224,
+          "lon": -46.6523547,
+          "distancia_m": 1161
+        },
+        {
+          "nome": "AACD - Servidor",
+          "lat": -23.597405,
+          "lon": -46.6523656,
+          "distancia_m": 1164
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Smart Fit",
+          "lat": -23.6011317,
+          "lon": -46.6654699,
+          "distancia_m": 240
+        },
+        {
+          "nome": "Selfit",
+          "lat": -23.603991,
+          "lon": -46.6642556,
+          "distancia_m": 441
+        },
+        {
+          "nome": "Aura Pilates",
+          "lat": -23.6010771,
+          "lon": -46.6695581,
+          "distancia_m": 637
+        },
+        {
+          "nome": "Action 360",
+          "lat": -23.6054162,
+          "lon": -46.6699038,
+          "distancia_m": 888
+        },
+        {
+          "nome": "Kvra Gym",
+          "lat": -23.6068094,
+          "lon": -46.6690842,
+          "distancia_m": 944
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Pague Menos",
+          "lat": -23.6025028,
+          "lon": -46.6642528,
+          "distancia_m": 281
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.6021624,
+          "lon": -46.6613191,
+          "distancia_m": 312
+        },
+        {
+          "nome": "Drogasil",
+          "lat": -23.6029711,
+          "lon": -46.6637289,
+          "distancia_m": 321
+        },
+        {
+          "nome": "Droga Raia",
+          "lat": -23.6009285,
+          "lon": -46.6668474,
+          "distancia_m": 363
+        },
+        {
+          "nome": "Drogaria Sao Paulo",
+          "lat": -23.5997925,
+          "lon": -46.6682879,
+          "distancia_m": 499
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça João do Pulo",
+          "lat": -23.5976381,
+          "lon": -46.6650917,
+          "distancia_m": 324
+        },
+        {
+          "nome": "Praça do Pombo",
+          "lat": -23.603788,
+          "lon": -46.6627213,
+          "distancia_m": 416
+        },
+        {
+          "nome": "Praça Nossa Senhora Aparecida",
+          "lat": -23.6032868,
+          "lon": -46.6610296,
+          "distancia_m": 429
+        },
+        {
+          "nome": "Praça do Pombo",
+          "lat": -23.6040417,
+          "lon": -46.6629588,
+          "distancia_m": 441
+        },
+        {
+          "nome": "Praça Renato Ynama",
+          "lat": -23.5960862,
+          "lon": -46.6634892,
+          "distancia_m": 446
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Ciclovia Inhambú",
+          "lat": -23.5968794,
+          "lon": -46.6658389,
+          "distancia_m": 436
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.6000792,
+          "lon": -46.6588953,
+          "distancia_m": 459
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.6001628,
+          "lon": -46.658778,
+          "distancia_m": 471
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.6001076,
+          "lon": -46.6587277,
+          "distancia_m": 476
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.6000612,
+          "lon": -46.658649,
+          "distancia_m": 484
+        }
+      ]
+    }
+  },
+  "24316c1a9985a7e5": {
+    "cached_at": "2026-06-14T17:23:28.424680+00:00",
+    "lat": -23.5712,
+    "lon": -46.6562,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Escola Kumon",
+          "lat": -23.5712647,
+          "lon": -46.6561862,
+          "distancia_m": 7
+        },
+        {
+          "nome": "Colégio Winnicott",
+          "lat": -23.5701355,
+          "lon": -46.6571707,
+          "distancia_m": 154
+        },
+        {
+          "nome": "Escola Dom Ratinho",
+          "lat": -23.5727588,
+          "lon": -46.6577123,
+          "distancia_m": 232
+        },
+        {
+          "nome": "Escola Pipoquinha",
+          "lat": -23.5707203,
+          "lon": -46.6527579,
+          "distancia_m": 355
+        },
+        {
+          "nome": "Escola",
+          "lat": -23.5701382,
+          "lon": -46.6604211,
+          "distancia_m": 446
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Carrefour",
+          "lat": -23.5703545,
+          "lon": -46.660934,
+          "distancia_m": 492
+        }
+      ],
+      "metro": [
+        {
+          "nome": "Metrò Brigadeiro",
+          "lat": -23.5681099,
+          "lon": -46.6486487,
+          "distancia_m": 843
+        },
+        {
+          "nome": "Metro Trianon MASP",
+          "lat": -23.5639287,
+          "lon": -46.6536861,
+          "distancia_m": 848
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.5634483,
+          "lon": -46.6542873,
+          "distancia_m": 884
+        },
+        {
+          "nome": "Metro Trianon MASP",
+          "lat": -23.5634821,
+          "lon": -46.6537991,
+          "distancia_m": 892
+        },
+        {
+          "nome": "Trianon-Masp",
+          "lat": -23.5633121,
+          "lon": -46.6542028,
+          "distancia_m": 900
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Studio de Personal Trainer Rachel de Gouvêa",
+          "lat": -23.5674919,
+          "lon": -46.6545983,
+          "distancia_m": 443
+        },
+        {
+          "nome": "Action 360º",
+          "lat": -23.565806,
+          "lon": -46.6534448,
+          "distancia_m": 662
+        },
+        {
+          "nome": "Top Form Academia",
+          "lat": -23.5678637,
+          "lon": -46.6620233,
+          "distancia_m": 700
+        },
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5670362,
+          "lon": -46.6494162,
+          "distancia_m": 832
+        },
+        {
+          "nome": "Ondex Fitnees",
+          "lat": -23.5672655,
+          "lon": -46.6486529,
+          "distancia_m": 885
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Drogaria Tio Luiz",
+          "lat": -23.5704075,
+          "lon": -46.6554145,
+          "distancia_m": 119
+        },
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5718695,
+          "lon": -46.6572215,
+          "distancia_m": 128
+        },
+        {
+          "nome": "Drogasil",
+          "lat": -23.5699646,
+          "lon": -46.6574581,
+          "distancia_m": 188
+        },
+        {
+          "nome": "Farmácio Orthomolecular",
+          "lat": -23.5718417,
+          "lon": -46.6539957,
+          "distancia_m": 236
+        },
+        {
+          "nome": "Drogaria Extra",
+          "lat": -23.5738465,
+          "lon": -46.6553147,
+          "distancia_m": 308
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça José Munia",
+          "lat": -23.5743977,
+          "lon": -46.6588647,
+          "distancia_m": 447
+        },
+        {
+          "nome": "Praça Vera Portella Trabulsi (Praça da Jaú)",
+          "lat": -23.5694113,
+          "lon": -46.6514934,
+          "distancia_m": 519
+        },
+        {
+          "nome": "Praça Reynaldo Porchat de Assis",
+          "lat": -23.5724679,
+          "lon": -46.6619934,
+          "distancia_m": 607
+        },
+        {
+          "nome": "Praça Reynaldo Porchat de Assis",
+          "lat": -23.5722557,
+          "lon": -46.6622234,
+          "distancia_m": 625
+        },
+        {
+          "nome": "Praça Reynaldo Porchat de Assis",
+          "lat": -23.5727361,
+          "lon": -46.6621249,
+          "distancia_m": 628
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Rua Honduras",
+          "lat": -23.5752248,
+          "lon": -46.6618294,
+          "distancia_m": 728
+        },
+        {
+          "nome": "Rua Paulino Camasmie",
+          "lat": -23.5782955,
+          "lon": -46.6589305,
+          "distancia_m": 837
+        },
+        {
+          "nome": "Rua Paulino Camasmie",
+          "lat": -23.5783368,
+          "lon": -46.6588875,
+          "distancia_m": 840
+        },
+        {
+          "nome": "Rua Honduras",
+          "lat": -23.572724,
+          "lon": -46.6645106,
+          "distancia_m": 864
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5786442,
+          "lon": -46.6592502,
+          "distancia_m": 884
+        }
+      ]
+    }
+  },
+  "43e82e5af2763e01": {
+    "cached_at": "2026-06-14T17:24:15.814677+00:00",
+    "lat": -23.5591,
+    "lon": -46.6939,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Colegio Palmares",
+          "lat": -23.5603174,
+          "lon": -46.6953431,
+          "distancia_m": 200
+        },
+        {
+          "nome": "Escola",
+          "lat": -23.5576041,
+          "lon": -46.697858,
+          "distancia_m": 436
+        },
+        {
+          "nome": "Colegio Horizontes",
+          "lat": -23.5549433,
+          "lon": -46.6908196,
+          "distancia_m": 559
+        },
+        {
+          "nome": "Escola Estadual Alfredo Bresser",
+          "lat": -23.5648113,
+          "lon": -46.6960037,
+          "distancia_m": 670
+        },
+        {
+          "nome": "Centro Britânico",
+          "lat": -23.5626008,
+          "lon": -46.6881195,
+          "distancia_m": 706
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Mister Narguiles Shisha Shop",
+          "lat": -23.5636559,
+          "lon": -46.6918718,
+          "distancia_m": 547
+        }
+      ],
+      "metro": [
+        {
+          "nome": "Faria Lima",
+          "lat": -23.5668994,
+          "lon": -46.6934492,
+          "distancia_m": 868
+        },
+        {
+          "nome": "Faria Lima",
+          "lat": -23.5672551,
+          "lon": -46.6939585,
+          "distancia_m": 907
+        },
+        {
+          "nome": "Faria Lima",
+          "lat": -23.5672625,
+          "lon": -46.6941088,
+          "distancia_m": 908
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Oficina de Saúde",
+          "lat": -23.5576542,
+          "lon": -46.6915506,
+          "distancia_m": 288
+        },
+        {
+          "nome": "Canto do Corpo",
+          "lat": -23.5612721,
+          "lon": -46.6977788,
+          "distancia_m": 463
+        },
+        {
+          "nome": "Integra",
+          "lat": -23.554949,
+          "lon": -46.6931156,
+          "distancia_m": 468
+        },
+        {
+          "nome": "Sou Treino Coletivo",
+          "lat": -23.563223,
+          "lon": -46.6919823,
+          "distancia_m": 498
+        },
+        {
+          "nome": "Fabrica Escalada",
+          "lat": -23.555998,
+          "lon": -46.6889809,
+          "distancia_m": 609
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Formularium",
+          "lat": -23.5616833,
+          "lon": -46.6930816,
+          "distancia_m": 299
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5618497,
+          "lon": -46.6924125,
+          "distancia_m": 341
+        },
+        {
+          "nome": "Raia",
+          "lat": -23.5586416,
+          "lon": -46.6976735,
+          "distancia_m": 388
+        },
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5599781,
+          "lon": -46.6898225,
+          "distancia_m": 427
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5563451,
+          "lon": -46.6909727,
+          "distancia_m": 428
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça Doutor Luiz Carlos de Toledo",
+          "lat": -23.5597856,
+          "lon": -46.6942501,
+          "distancia_m": 84
+        },
+        {
+          "nome": "Praça Senador Lineu Prestes",
+          "lat": -23.5587898,
+          "lon": -46.6924118,
+          "distancia_m": 156
+        },
+        {
+          "nome": "Praça Professor Resende Puech",
+          "lat": -23.559242,
+          "lon": -46.6962004,
+          "distancia_m": 235
+        },
+        {
+          "nome": "Praça Reverendo João Yasoji Ito",
+          "lat": -23.5616962,
+          "lon": -46.694444,
+          "distancia_m": 294
+        },
+        {
+          "nome": "Praça André Baldin de Souza",
+          "lat": -23.5569766,
+          "lon": -46.6957154,
+          "distancia_m": 300
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Rua Simão Álvares",
+          "lat": -23.5591683,
+          "lon": -46.6921227,
+          "distancia_m": 181
+        },
+        {
+          "nome": "Rua Simão Álvares",
+          "lat": -23.5601018,
+          "lon": -46.6914493,
+          "distancia_m": 274
+        },
+        {
+          "nome": "Ciclovia da Avenida Faria Lima",
+          "lat": -23.5636202,
+          "lon": -46.6947543,
+          "distancia_m": 510
+        },
+        {
+          "nome": "Ciclovia da Avenida Pedroso de Morais",
+          "lat": -23.5584739,
+          "lon": -46.6988976,
+          "distancia_m": 514
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5586666,
+          "lon": -46.6989323,
+          "distancia_m": 515
+        }
+      ]
+    }
+  },
+  "919c66019a431efa": {
+    "cached_at": "2026-06-14T17:55:58.318713+00:00",
+    "lat": -23.5551,
+    "lon": -46.66,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Colégio São Luís",
+          "lat": -23.5564399,
+          "lon": -46.6608632,
+          "distancia_m": 173
+        },
+        {
+          "nome": "Wiseup",
+          "lat": -23.5530852,
+          "lon": -46.6592618,
+          "distancia_m": 236
+        },
+        {
+          "nome": "WA Danças",
+          "lat": -23.5552368,
+          "lon": -46.6570294,
+          "distancia_m": 303
+        },
+        {
+          "nome": "Escola",
+          "lat": -23.5562204,
+          "lon": -46.6565251,
+          "distancia_m": 375
+        },
+        {
+          "nome": "FAM Faculdade das Américas",
+          "lat": -23.5535402,
+          "lon": -46.6549614,
+          "distancia_m": 542
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Dia",
+          "lat": -23.5540676,
+          "lon": -46.6612516,
+          "distancia_m": 172
+        },
+        {
+          "nome": "Empório Santa Rita",
+          "lat": -23.5568753,
+          "lon": -46.6607135,
+          "distancia_m": 210
+        },
+        {
+          "nome": "Augusta sacolão e mercado",
+          "lat": -23.5549546,
+          "lon": -46.6567313,
+          "distancia_m": 334
+        },
+        {
+          "nome": "Pão de Açúcar",
+          "lat": -23.5564237,
+          "lon": -46.6636985,
+          "distancia_m": 405
+        },
+        {
+          "nome": "Remax",
+          "lat": -23.5530035,
+          "lon": -46.6565065,
+          "distancia_m": 426
+        }
+      ],
+      "metro": [
+        {
+          "nome": "Metro",
+          "lat": -23.5558486,
+          "lon": -46.6614484,
+          "distancia_m": 169
+        },
+        {
+          "nome": "Paulista - Pernambucanas",
+          "lat": -23.555315,
+          "lon": -46.6619477,
+          "distancia_m": 200
+        },
+        {
+          "nome": "Metrô Paulista",
+          "lat": -23.5552209,
+          "lon": -46.6620835,
+          "distancia_m": 213
+        },
+        {
+          "nome": "Metrô Paulista",
+          "lat": -23.5549109,
+          "lon": -46.6622527,
+          "distancia_m": 231
+        },
+        {
+          "nome": "Metro Consolação",
+          "lat": -23.5574413,
+          "lon": -46.6607549,
+          "distancia_m": 271
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Matrika Yoga",
+          "lat": -23.5557559,
+          "lon": -46.6575487,
+          "distancia_m": 260
+        },
+        {
+          "nome": "Academia",
+          "lat": -23.5527318,
+          "lon": -46.6587743,
+          "distancia_m": 291
+        },
+        {
+          "nome": "Bluefit",
+          "lat": -23.5569621,
+          "lon": -46.6570913,
+          "distancia_m": 362
+        },
+        {
+          "nome": "Mundo Verde",
+          "lat": -23.5587799,
+          "lon": -46.6615855,
+          "distancia_m": 440
+        },
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5538206,
+          "lon": -46.6554899,
+          "distancia_m": 481
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Drug And Drug",
+          "lat": -23.5563638,
+          "lon": -46.6598319,
+          "distancia_m": 142
+        },
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5566214,
+          "lon": -46.6604206,
+          "distancia_m": 175
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5566845,
+          "lon": -46.6613614,
+          "distancia_m": 224
+        },
+        {
+          "nome": "Drogasil",
+          "lat": -23.5563052,
+          "lon": -46.6619012,
+          "distancia_m": 236
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5568624,
+          "lon": -46.6620922,
+          "distancia_m": 290
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça José Molina",
+          "lat": -23.555843,
+          "lon": -46.6638801,
+          "distancia_m": 404
+        },
+        {
+          "nome": "Praça Marechal Cordeiro de Farias",
+          "lat": -23.5547552,
+          "lon": -46.6640262,
+          "distancia_m": 412
+        },
+        {
+          "nome": "Praça Humberto de Campos",
+          "lat": -23.5521891,
+          "lon": -46.6629262,
+          "distancia_m": 440
+        },
+        {
+          "nome": "Praça Raízes do Brasil",
+          "lat": -23.5541382,
+          "lon": -46.6646397,
+          "distancia_m": 485
+        },
+        {
+          "nome": "Praça Raízes do Brasil",
+          "lat": -23.553871,
+          "lon": -46.664692,
+          "distancia_m": 497
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Rua da Consolação",
+          "lat": -23.5555913,
+          "lon": -46.6629419,
+          "distancia_m": 305
+        },
+        {
+          "nome": "Ciclovia Paulista",
+          "lat": -23.5559667,
+          "lon": -46.6628348,
+          "distancia_m": 305
+        },
+        {
+          "nome": "Ciclovia da Avenida Paulista",
+          "lat": -23.5554472,
+          "lon": -46.6631033,
+          "distancia_m": 319
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.556032,
+          "lon": -46.6629841,
+          "distancia_m": 321
+        },
+        {
+          "nome": "Avenida Paulista",
+          "lat": -23.5547987,
+          "lon": -46.6637523,
+          "distancia_m": 384
+        }
+      ]
+    }
+  },
+  "a59b98af95209d7d": {
+    "cached_at": "2026-06-14T17:56:04.821288+00:00",
+    "lat": -23.5833,
+    "lon": -46.675,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Escola Nossa Senhora das Graças",
+          "lat": -23.5829887,
+          "lon": -46.6732189,
+          "distancia_m": 185
+        },
+        {
+          "nome": "Escola Estadual Ludovina Credidio Peixoto",
+          "lat": -23.5818499,
+          "lon": -46.6726356,
+          "distancia_m": 290
+        },
+        {
+          "nome": "Escola Lourenço Castanho - Unidade JK",
+          "lat": -23.5857021,
+          "lon": -46.6701723,
+          "distancia_m": 560
+        },
+        {
+          "nome": "Colégio Sagrado Coração de Maria",
+          "lat": -23.5792694,
+          "lon": -46.6788018,
+          "distancia_m": 592
+        },
+        {
+          "nome": "Colegio Domus Sapientiae",
+          "lat": -23.5890012,
+          "lon": -46.6749037,
+          "distancia_m": 634
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Dia",
+          "lat": -23.5853031,
+          "lon": -46.679712,
+          "distancia_m": 529
+        }
+      ],
+      "metro": [],
+      "academia": [
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5858372,
+          "lon": -46.6792118,
+          "distancia_m": 514
+        },
+        {
+          "nome": "Sett Academia",
+          "lat": -23.5891107,
+          "lon": -46.678887,
+          "distancia_m": 758
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Farmácia São Paulo",
+          "lat": -23.5834659,
+          "lon": -46.6759305,
+          "distancia_m": 97
+        },
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5837837,
+          "lon": -46.6721534,
+          "distancia_m": 295
+        },
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5808438,
+          "lon": -46.6708188,
+          "distancia_m": 506
+        },
+        {
+          "nome": "Drogasil",
+          "lat": -23.5874743,
+          "lon": -46.6771017,
+          "distancia_m": 511
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça Haya de La Torre",
+          "lat": -23.5853862,
+          "lon": -46.6719681,
+          "distancia_m": 386
+        },
+        {
+          "nome": "Praça Haya de La Torre",
+          "lat": -23.5853066,
+          "lon": -46.6716026,
+          "distancia_m": 412
+        },
+        {
+          "nome": "Praça Haya de La Torre",
+          "lat": -23.5852396,
+          "lon": -46.671284,
+          "distancia_m": 436
+        },
+        {
+          "nome": "Praça Ministro Alfredo Buzaid",
+          "lat": -23.5857395,
+          "lon": -46.6714219,
+          "distancia_m": 454
+        },
+        {
+          "nome": "Praça Dom Gastão Liberal Pinto",
+          "lat": -23.5836769,
+          "lon": -46.6702335,
+          "distancia_m": 488
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Ciclovia Faria Lima",
+          "lat": -23.5850788,
+          "lon": -46.6831886,
+          "distancia_m": 858
+        },
+        {
+          "nome": "Ciclovia Faria Lima",
+          "lat": -23.593236,
+          "lon": -46.6797423,
+          "distancia_m": 1206
+        },
+        {
+          "nome": "Ciclovia da Avenida Faria Lima",
+          "lat": -23.5763296,
+          "lon": -46.6875841,
+          "distancia_m": 1498
+        }
+      ]
+    }
+  },
+  "4bae000cf062e975": {
+    "cached_at": "2026-06-14T17:56:20.927007+00:00",
+    "lat": -23.5592,
+    "lon": -46.6443,
+    "pois": {
+      "escola": [
+        {
+          "nome": "EMEF Celso Leite Ribeiro Filho",
+          "lat": -23.5572587,
+          "lon": -46.64172,
+          "distancia_m": 340
+        },
+        {
+          "nome": "Escola",
+          "lat": -23.5558702,
+          "lon": -46.6464216,
+          "distancia_m": 429
+        },
+        {
+          "nome": "Colégio J. R. Passalacqua",
+          "lat": -23.5547971,
+          "lon": -46.6452702,
+          "distancia_m": 499
+        },
+        {
+          "nome": "Escola Pro-tec",
+          "lat": -23.5574843,
+          "lon": -46.6390903,
+          "distancia_m": 564
+        },
+        {
+          "nome": "ETAPA - São Joaquim",
+          "lat": -23.561764,
+          "lon": -46.6390076,
+          "distancia_m": 610
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Extra Supermercado",
+          "lat": -23.5577098,
+          "lon": -46.6400676,
+          "distancia_m": 462
+        }
+      ],
+      "metro": [
+        {
+          "nome": "Metro",
+          "lat": -23.5617926,
+          "lon": -46.6388494,
+          "distancia_m": 626
+        },
+        {
+          "nome": "São Joaquim",
+          "lat": -23.5615965,
+          "lon": -46.6386084,
+          "distancia_m": 638
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.5618309,
+          "lon": -46.6384965,
+          "distancia_m": 660
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.5551635,
+          "lon": -46.6360048,
+          "distancia_m": 957
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.5553192,
+          "lon": -46.6356836,
+          "distancia_m": 979
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5604894,
+          "lon": -46.6384415,
+          "distancia_m": 614
+        },
+        {
+          "nome": "Blue Fit",
+          "lat": -23.5590082,
+          "lon": -46.637662,
+          "distancia_m": 677
+        },
+        {
+          "nome": "Target Fit Club",
+          "lat": -23.5550567,
+          "lon": -46.6390273,
+          "distancia_m": 708
+        },
+        {
+          "nome": "Blue",
+          "lat": -23.551503,
+          "lon": -46.6447585,
+          "distancia_m": 857
+        },
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5548127,
+          "lon": -46.6514787,
+          "distancia_m": 879
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Farmácia Tabajara",
+          "lat": -23.5627888,
+          "lon": -46.6455723,
+          "distancia_m": 420
+        },
+        {
+          "nome": "Drogasil",
+          "lat": -23.5569123,
+          "lon": -46.640128,
+          "distancia_m": 496
+        },
+        {
+          "nome": "Raia",
+          "lat": -23.5629688,
+          "lon": -46.6472773,
+          "distancia_m": 517
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça Dom Orione",
+          "lat": -23.5602067,
+          "lon": -46.6457762,
+          "distancia_m": 188
+        },
+        {
+          "nome": "Praça dos Franceses",
+          "lat": -23.5622593,
+          "lon": -46.6481246,
+          "distancia_m": 517
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5588175,
+          "lon": -46.6391346,
+          "distancia_m": 528
+        },
+        {
+          "nome": "Praça Pérola Byington",
+          "lat": -23.555846,
+          "lon": -46.6398513,
+          "distancia_m": 587
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5586689,
+          "lon": -46.6501327,
+          "distancia_m": 597
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Rua Rui Barbosa",
+          "lat": -23.5593584,
+          "lon": -46.6453004,
+          "distancia_m": 103
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5588538,
+          "lon": -46.6452417,
+          "distancia_m": 103
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5587428,
+          "lon": -46.6452505,
+          "distancia_m": 109
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5588569,
+          "lon": -46.6453131,
+          "distancia_m": 110
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.558751,
+          "lon": -46.6452841,
+          "distancia_m": 112
+        }
+      ]
+    }
+  },
+  "10e1859775c52b15": {
+    "cached_at": "2026-06-14T17:57:01.801530+00:00",
+    "lat": -23.6236,
+    "lon": -46.6993,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Dafne Macruz",
+          "lat": -23.6316457,
+          "lon": -46.702619,
+          "distancia_m": 956
+        }
+      ],
+      "mercado": [],
+      "metro": [
+        {
+          "nome": "Morumbi",
+          "lat": -23.6215931,
+          "lon": -46.7016426,
+          "distancia_m": 327
+        },
+        {
+          "nome": "Brooklin",
+          "lat": -23.6268017,
+          "lon": -46.6881279,
+          "distancia_m": 1193
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Academia",
+          "lat": -23.6303952,
+          "lon": -46.6996203,
+          "distancia_m": 756
+        }
+      ],
+      "farmacia": [],
+      "parque": [
+        {
+          "nome": "Praça Rochaverá",
+          "lat": -23.6231308,
+          "lon": -46.7001069,
+          "distancia_m": 97
+        },
+        {
+          "nome": "Praça do Morumbi Shopping",
+          "lat": -23.6246292,
+          "lon": -46.6987313,
+          "distancia_m": 128
+        },
+        {
+          "nome": "Praça Rochaverá",
+          "lat": -23.6240211,
+          "lon": -46.7005357,
+          "distancia_m": 134
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.6242644,
+          "lon": -46.7007308,
+          "distancia_m": 163
+        },
+        {
+          "nome": "Praça Rochaverá",
+          "lat": -23.6231011,
+          "lon": -46.7008675,
+          "distancia_m": 169
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Ciclovia Avenida Doutor Chucri Zaidan",
+          "lat": -23.6216686,
+          "lon": -46.6989007,
+          "distancia_m": 219
+        },
+        {
+          "nome": "Ciclovia Avenida Chucri Zaidan",
+          "lat": -23.6249102,
+          "lon": -46.7015557,
+          "distancia_m": 272
+        },
+        {
+          "nome": "Ciclovia Avenida Doutor Chucri Zaidan",
+          "lat": -23.6203439,
+          "lon": -46.6983247,
+          "distancia_m": 375
+        },
+        {
+          "nome": "Ciclovia Avenida Cecília Lottenberg",
+          "lat": -23.6267965,
+          "lon": -46.7046321,
+          "distancia_m": 649
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.6263687,
+          "lon": -46.7056233,
+          "distancia_m": 714
+        }
+      ]
+    }
+  },
+  "ebf5f1400ae30b3e": {
+    "cached_at": "2026-06-14T18:07:07.487580+00:00",
+    "lat": -23.5467,
+    "lon": -46.6592,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Escola Panamericana",
+          "lat": -23.5489826,
+          "lon": -46.6597054,
+          "distancia_m": 259
+        },
+        {
+          "nome": "Anglo Sergipe",
+          "lat": -23.549669,
+          "lon": -46.6546758,
+          "distancia_m": 567
+        },
+        {
+          "nome": "Colégio Sion",
+          "lat": -23.5416814,
+          "lon": -46.6605277,
+          "distancia_m": 574
+        },
+        {
+          "nome": "Escola Paulista da Magistratura",
+          "lat": -23.5510619,
+          "lon": -46.6547457,
+          "distancia_m": 664
+        },
+        {
+          "nome": "Colégio Rio Branco",
+          "lat": -23.5405691,
+          "lon": -46.6603777,
+          "distancia_m": 692
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Empório Zilanna",
+          "lat": -23.5486294,
+          "lon": -46.6553321,
+          "distancia_m": 449
+        },
+        {
+          "nome": "Mercado Extra",
+          "lat": -23.5486282,
+          "lon": -46.6546443,
+          "distancia_m": 511
+        }
+      ],
+      "metro": [
+        {
+          "nome": "Metro",
+          "lat": -23.5486553,
+          "lon": -46.6524606,
+          "distancia_m": 721
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.548777,
+          "lon": -46.652287,
+          "distancia_m": 742
+        },
+        {
+          "nome": "Higienópolis-Mackenzie",
+          "lat": -23.5489592,
+          "lon": -46.6523049,
+          "distancia_m": 746
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.5491309,
+          "lon": -46.6521564,
+          "distancia_m": 767
+        },
+        {
+          "nome": "Metrô Paulista",
+          "lat": -23.5549109,
+          "lon": -46.6622527,
+          "distancia_m": 965
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Velocity",
+          "lat": -23.5437754,
+          "lon": -46.6604502,
+          "distancia_m": 349
+        },
+        {
+          "nome": "Academia",
+          "lat": -23.5527318,
+          "lon": -46.6587743,
+          "distancia_m": 672
+        },
+        {
+          "nome": "Meister Pilates",
+          "lat": -23.5396325,
+          "lon": -46.6579143,
+          "distancia_m": 797
+        },
+        {
+          "nome": "Competition Higienópolis",
+          "lat": -23.5392901,
+          "lon": -46.6583775,
+          "distancia_m": 828
+        },
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5538206,
+          "lon": -46.6554899,
+          "distancia_m": 877
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Pague Menos",
+          "lat": -23.5479103,
+          "lon": -46.6592003,
+          "distancia_m": 135
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5455576,
+          "lon": -46.6574324,
+          "distancia_m": 220
+        },
+        {
+          "nome": "Drogasil",
+          "lat": -23.548752,
+          "lon": -46.6594537,
+          "distancia_m": 230
+        },
+        {
+          "nome": "Drogasil",
+          "lat": -23.5449967,
+          "lon": -46.6570416,
+          "distancia_m": 290
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.544086,
+          "lon": -46.6604281,
+          "distancia_m": 316
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Parque Buenos Aires",
+          "lat": -23.5455424,
+          "lon": -46.6586811,
+          "distancia_m": 139
+        },
+        {
+          "nome": "Praça Villaboim",
+          "lat": -23.5443482,
+          "lon": -46.6606082,
+          "distancia_m": 298
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5483962,
+          "lon": -46.6622117,
+          "distancia_m": 360
+        },
+        {
+          "nome": "Praça Vitor del Mazo",
+          "lat": -23.54974,
+          "lon": -46.657783,
+          "distancia_m": 368
+        },
+        {
+          "nome": "Praça Antônio Martins Pinto",
+          "lat": -23.5461195,
+          "lon": -46.662826,
+          "distancia_m": 375
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Praça Vilaboim",
+          "lat": -23.5445348,
+          "lon": -46.6605455,
+          "distancia_m": 277
+        },
+        {
+          "nome": "Rua Armando Penteado",
+          "lat": -23.5455507,
+          "lon": -46.6621684,
+          "distancia_m": 328
+        },
+        {
+          "nome": "Rua Armando Penteado",
+          "lat": -23.5461513,
+          "lon": -46.6627981,
+          "distancia_m": 372
+        },
+        {
+          "nome": "Rua Goiás",
+          "lat": -23.5495198,
+          "lon": -46.6620597,
+          "distancia_m": 428
+        },
+        {
+          "nome": "Rua Itaquera",
+          "lat": -23.5496763,
+          "lon": -46.6619991,
+          "distancia_m": 437
+        }
+      ]
+    }
+  },
+  "a97caef73b4058dc": {
+    "cached_at": "2026-06-14T18:07:12.342423+00:00",
+    "lat": -23.526,
+    "lon": -46.7057,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Escola Estadual Pereira Barreto",
+          "lat": -23.5248185,
+          "lon": -46.7053139,
+          "distancia_m": 137
+        },
+        {
+          "nome": "Colégio Módulo",
+          "lat": -23.5284995,
+          "lon": -46.703129,
+          "distancia_m": 382
+        },
+        {
+          "nome": "Escola Estadual Anhanguera",
+          "lat": -23.5216696,
+          "lon": -46.7057354,
+          "distancia_m": 482
+        },
+        {
+          "nome": "E.E Romeu de Moraes",
+          "lat": -23.5316793,
+          "lon": -46.7040577,
+          "distancia_m": 653
+        },
+        {
+          "nome": "Escola Municipal de Ensino Infantil Jean Piaget",
+          "lat": -23.530733,
+          "lon": -46.7128731,
+          "distancia_m": 901
+        }
+      ],
+      "mercado": [],
+      "metro": [
+        {
+          "nome": "Lapa - Senac (Linha 8)",
+          "lat": -23.5199997,
+          "lon": -46.6991734,
+          "distancia_m": 942
+        },
+        {
+          "nome": "Lapa (Linha 7)",
+          "lat": -23.5175159,
+          "lon": -46.7040355,
+          "distancia_m": 959
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5250431,
+          "lon": -46.7018605,
+          "distancia_m": 406
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Pharmasol",
+          "lat": -23.5258207,
+          "lon": -46.7068999,
+          "distancia_m": 124
+        },
+        {
+          "nome": "Farma&Cia",
+          "lat": -23.5281379,
+          "lon": -46.7046143,
+          "distancia_m": 262
+        },
+        {
+          "nome": "Farma Civica",
+          "lat": -23.5277954,
+          "lon": -46.7039368,
+          "distancia_m": 269
+        },
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5281698,
+          "lon": -46.7042764,
+          "distancia_m": 282
+        },
+        {
+          "nome": "Farmacia Carrefour",
+          "lat": -23.5234627,
+          "lon": -46.7044619,
+          "distancia_m": 309
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça Martinho de Barros",
+          "lat": -23.5255445,
+          "lon": -46.7068407,
+          "distancia_m": 127
+        },
+        {
+          "nome": "Praça Professor José Azevedo Antunes",
+          "lat": -23.5242735,
+          "lon": -46.7056064,
+          "distancia_m": 192
+        },
+        {
+          "nome": "Praça São Crispim",
+          "lat": -23.5281079,
+          "lon": -46.7054884,
+          "distancia_m": 235
+        },
+        {
+          "nome": "Praça Professora Jacyra do Carmo Curado",
+          "lat": -23.5236053,
+          "lon": -46.7045206,
+          "distancia_m": 292
+        },
+        {
+          "nome": "Praça Cívica",
+          "lat": -23.5279711,
+          "lon": -46.7036296,
+          "distancia_m": 304
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5254341,
+          "lon": -46.7064806,
+          "distancia_m": 101
+        },
+        {
+          "nome": "Rua Coriolano",
+          "lat": -23.5254907,
+          "lon": -46.7046876,
+          "distancia_m": 118
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5255091,
+          "lon": -46.7067251,
+          "distancia_m": 118
+        },
+        {
+          "nome": "Rua Coriolano",
+          "lat": -23.52577,
+          "lon": -46.7025669,
+          "distancia_m": 320
+        },
+        {
+          "nome": "Rua Coriolano",
+          "lat": -23.5258691,
+          "lon": -46.7013544,
+          "distancia_m": 443
+        }
+      ]
+    }
+  },
+  "2854a0f3a5a3b95e": {
+    "cached_at": "2026-06-14T18:31:20.499343+00:00",
+    "lat": -23.5389,
+    "lon": -46.5722,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Colégio Agostiniano Mendel",
+          "lat": -23.5425994,
+          "lon": -46.5684044,
+          "distancia_m": 565
+        },
+        {
+          "nome": "E.E Visconde Congonhas do Campo",
+          "lat": -23.5436246,
+          "lon": -46.5743418,
+          "distancia_m": 569
+        },
+        {
+          "nome": "E.E Erasmo Braga",
+          "lat": -23.5337988,
+          "lon": -46.5735664,
+          "distancia_m": 584
+        },
+        {
+          "nome": "Escola Estadual Oswaldo Catalano",
+          "lat": -23.5383245,
+          "lon": -46.5798613,
+          "distancia_m": 784
+        },
+        {
+          "nome": "Colégio Esperanto",
+          "lat": -23.5314389,
+          "lon": -46.5708918,
+          "distancia_m": 840
+        }
+      ],
+      "mercado": [],
+      "metro": [
+        {
+          "nome": "Tatuapé",
+          "lat": -23.5402524,
+          "lon": -46.5766424,
+          "distancia_m": 477
+        },
+        {
+          "nome": "Carrão – Assaí Atacadista",
+          "lat": -23.5378874,
+          "lon": -46.5642624,
+          "distancia_m": 817
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Academia",
+          "lat": -23.5377867,
+          "lon": -46.5749297,
+          "distancia_m": 305
+        },
+        {
+          "nome": "Pró 3",
+          "lat": -23.5339628,
+          "lon": -46.5725721,
+          "distancia_m": 550
+        },
+        {
+          "nome": "Just Fit",
+          "lat": -23.5423216,
+          "lon": -46.5669318,
+          "distancia_m": 658
+        },
+        {
+          "nome": "FSAKM - Federação Sulamericana de Krav Maga",
+          "lat": -23.5456506,
+          "lon": -46.5713322,
+          "distancia_m": 756
+        },
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5338095,
+          "lon": -46.5654294,
+          "distancia_m": 893
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Drogasil",
+          "lat": -23.5359386,
+          "lon": -46.5729702,
+          "distancia_m": 339
+        },
+        {
+          "nome": "Extrafarma",
+          "lat": -23.5389828,
+          "lon": -46.5767839,
+          "distancia_m": 467
+        },
+        {
+          "nome": "Fra",
+          "lat": -23.5390035,
+          "lon": -46.5675757,
+          "distancia_m": 472
+        },
+        {
+          "nome": "Farmacia",
+          "lat": -23.535376,
+          "lon": -46.5753886,
+          "distancia_m": 509
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça Pádua Dias",
+          "lat": -23.5387463,
+          "lon": -46.5716999,
+          "distancia_m": 54
+        },
+        {
+          "nome": "Praça Pádua Dias",
+          "lat": -23.5386406,
+          "lon": -46.5713504,
+          "distancia_m": 91
+        },
+        {
+          "nome": "Praça Santa Therezinha",
+          "lat": -23.5410245,
+          "lon": -46.5712837,
+          "distancia_m": 254
+        },
+        {
+          "nome": "Praça Santa Therezinha",
+          "lat": -23.540935,
+          "lon": -46.570825,
+          "distancia_m": 266
+        },
+        {
+          "nome": "Praça José Moreno",
+          "lat": -23.5362327,
+          "lon": -46.572271,
+          "distancia_m": 297
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Ciclovia Radial Leste (Caminho Verde)",
+          "lat": -23.5385316,
+          "lon": -46.5666279,
+          "distancia_m": 570
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5384574,
+          "lon": -46.5653183,
+          "distancia_m": 703
+        },
+        {
+          "nome": "Rua Apucarana",
+          "lat": -23.5387313,
+          "lon": -46.5652294,
+          "distancia_m": 711
+        },
+        {
+          "nome": "Rua Apucarana",
+          "lat": -23.5409253,
+          "lon": -46.5647208,
+          "distancia_m": 795
+        },
+        {
+          "nome": "Rua Apucarana",
+          "lat": -23.5435959,
+          "lon": -46.5640954,
+          "distancia_m": 977
+        }
+      ]
+    }
+  },
+  "cad95c489549c290": {
+    "cached_at": "2026-06-14T18:31:32.532100+00:00",
+    "lat": -23.4982,
+    "lon": -46.628,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Maple Bear",
+          "lat": -23.4979644,
+          "lon": -46.6283419,
+          "distancia_m": 44
+        },
+        {
+          "nome": "Escola Estadual Frontino Guimarães",
+          "lat": -23.4962264,
+          "lon": -46.6280036,
+          "distancia_m": 219
+        },
+        {
+          "nome": "Colégio Santana",
+          "lat": -23.4969938,
+          "lon": -46.625202,
+          "distancia_m": 315
+        },
+        {
+          "nome": "Conservatorio Musical São Paulo",
+          "lat": -23.4994053,
+          "lon": -46.6249188,
+          "distancia_m": 342
+        },
+        {
+          "nome": "Escola Estadual Padre Antônio Vieira",
+          "lat": -23.5016528,
+          "lon": -46.6252565,
+          "distancia_m": 475
+        }
+      ],
+      "mercado": [],
+      "metro": [
+        {
+          "nome": "Santana",
+          "lat": -23.5024374,
+          "lon": -46.6250887,
+          "distancia_m": 557
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.5025529,
+          "lon": -46.6250515,
+          "distancia_m": 570
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.5026122,
+          "lon": -46.6244336,
+          "distancia_m": 611
+        }
+      ],
+      "academia": [
+        {
+          "nome": "High point",
+          "lat": -23.502236,
+          "lon": -46.6315517,
+          "distancia_m": 577
+        },
+        {
+          "nome": "Academia",
+          "lat": -23.5037161,
+          "lon": -46.6264512,
+          "distancia_m": 633
+        },
+        {
+          "nome": "Smarkim gym",
+          "lat": -23.5037281,
+          "lon": -46.6262825,
+          "distancia_m": 639
+        },
+        {
+          "nome": "C4 gym",
+          "lat": -23.50011,
+          "lon": -46.6196017,
+          "distancia_m": 882
+        },
+        {
+          "nome": "Ever",
+          "lat": -23.5032238,
+          "lon": -46.6347988,
+          "distancia_m": 890
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Bifarma",
+          "lat": -23.4999407,
+          "lon": -46.6255603,
+          "distancia_m": 315
+        },
+        {
+          "nome": "Promofarma",
+          "lat": -23.4961396,
+          "lon": -46.6257508,
+          "distancia_m": 324
+        },
+        {
+          "nome": "PromoFarma",
+          "lat": -23.4957908,
+          "lon": -46.6257566,
+          "distancia_m": 352
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5006259,
+          "lon": -46.62577,
+          "distancia_m": 353
+        },
+        {
+          "nome": "Raia",
+          "lat": -23.500112,
+          "lon": -46.6319086,
+          "distancia_m": 452
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Largo Conselheiro Moreira de Barros",
+          "lat": -23.496954,
+          "lon": -46.6283928,
+          "distancia_m": 144
+        },
+        {
+          "nome": "Praça Margarida de Albuquerque Gimenez",
+          "lat": -23.4994721,
+          "lon": -46.6246537,
+          "distancia_m": 369
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.4994801,
+          "lon": -46.6242618,
+          "distancia_m": 407
+        },
+        {
+          "nome": "Praça Miguel Delgado",
+          "lat": -23.4943571,
+          "lon": -46.6273511,
+          "distancia_m": 432
+        },
+        {
+          "nome": "Praça Doutor José Augusto César",
+          "lat": -23.4930581,
+          "lon": -46.6299498,
+          "distancia_m": 605
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Rua Duarte de Azevedo",
+          "lat": -23.500945,
+          "lon": -46.6240549,
+          "distancia_m": 505
+        },
+        {
+          "nome": "Rua Duarte de Azevedo",
+          "lat": -23.5009723,
+          "lon": -46.6229643,
+          "distancia_m": 599
+        },
+        {
+          "nome": "Ciclovia Avenida Cruzeiro do Sul",
+          "lat": -23.5032002,
+          "lon": -46.6247727,
+          "distancia_m": 646
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5041266,
+          "lon": -46.6284433,
+          "distancia_m": 661
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5042103,
+          "lon": -46.628486,
+          "distancia_m": 670
+        }
+      ]
+    }
+  },
+  "daf915d47d552260": {
+    "cached_at": "2026-06-14T18:31:41.841214+00:00",
+    "lat": -23.5487,
+    "lon": -46.6024,
+    "pois": {
+      "escola": [
+        {
+          "nome": "E.M.E.F. Droutor Fábio da Silva Prado",
+          "lat": -23.5511539,
+          "lon": -46.5988105,
+          "distancia_m": 456
+        },
+        {
+          "nome": "EMEI Marcílio Dias",
+          "lat": -23.5486111,
+          "lon": -46.5974873,
+          "distancia_m": 501
+        },
+        {
+          "nome": "Centros de Convivência e Cooperativa (cecco)",
+          "lat": -23.5516671,
+          "lon": -46.5985111,
+          "distancia_m": 516
+        },
+        {
+          "nome": "Escola Estadual Oswaldo Cruz",
+          "lat": -23.5548433,
+          "lon": -46.6039246,
+          "distancia_m": 701
+        },
+        {
+          "nome": "Instituto de Educação Cruz de Malta",
+          "lat": -23.5539578,
+          "lon": -46.5974149,
+          "distancia_m": 775
+        }
+      ],
+      "mercado": [],
+      "metro": [
+        {
+          "nome": "Bresser-Mooca",
+          "lat": -23.546504,
+          "lon": -46.6069301,
+          "distancia_m": 522
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.5572097,
+          "lon": -46.6085699,
+          "distancia_m": 1136
+        },
+        {
+          "nome": "Juventus - Mooca",
+          "lat": -23.5580175,
+          "lon": -46.6082755,
+          "distancia_m": 1197
+        }
+      ],
+      "academia": [],
+      "farmacia": [],
+      "parque": [
+        {
+          "nome": "Praça Vicente Matheus",
+          "lat": -23.5483383,
+          "lon": -46.6018484,
+          "distancia_m": 69
+        },
+        {
+          "nome": "Praça Alfredo di Cunto",
+          "lat": -23.5488698,
+          "lon": -46.6031026,
+          "distancia_m": 74
+        },
+        {
+          "nome": "Praça Doutor Pérsio Molina",
+          "lat": -23.5506761,
+          "lon": -46.6011137,
+          "distancia_m": 256
+        },
+        {
+          "nome": "Praça Amo a Mooca",
+          "lat": -23.5528813,
+          "lon": -46.6023845,
+          "distancia_m": 465
+        },
+        {
+          "nome": "Praça Mário Vicente Pedro Piccoli",
+          "lat": -23.5466338,
+          "lon": -46.6064877,
+          "distancia_m": 476
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Ciclovia Viaduto Bresser",
+          "lat": -23.5503173,
+          "lon": -46.6010536,
+          "distancia_m": 226
+        },
+        {
+          "nome": "Ciclovia Viaduto Bresser",
+          "lat": -23.5469126,
+          "lon": -46.6036002,
+          "distancia_m": 233
+        },
+        {
+          "nome": "Ciclovia Viaduto Bresser",
+          "lat": -23.5504475,
+          "lon": -46.6009081,
+          "distancia_m": 247
+        },
+        {
+          "nome": "Ciclovia Viaduto Bresser",
+          "lat": -23.550486,
+          "lon": -46.6009513,
+          "distancia_m": 247
+        },
+        {
+          "nome": "Rua Bresser",
+          "lat": -23.5507236,
+          "lon": -46.6008084,
+          "distancia_m": 277
+        }
+      ]
+    }
+  },
+  "2a578e58c1d495b6": {
+    "cached_at": "2026-06-14T18:31:47.739710+00:00",
+    "lat": -23.6211,
+    "lon": -46.6627,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Colégio Paulicéia",
+          "lat": -23.6249906,
+          "lon": -46.6648369,
+          "distancia_m": 484
+        },
+        {
+          "nome": "EMEI Professora Lucy Garcia Salgado",
+          "lat": -23.6164187,
+          "lon": -46.6625681,
+          "distancia_m": 521
+        },
+        {
+          "nome": "EMPG Professor João Carlos da Silva Borges",
+          "lat": -23.6161714,
+          "lon": -46.662966,
+          "distancia_m": 549
+        },
+        {
+          "nome": "Escola Eco Bio",
+          "lat": -23.6144063,
+          "lon": -46.6597388,
+          "distancia_m": 803
+        },
+        {
+          "nome": "Colegio Lectus",
+          "lat": -23.6133692,
+          "lon": -46.6619571,
+          "distancia_m": 863
+        }
+      ],
+      "mercado": [],
+      "metro": [
+        {
+          "nome": "Metro",
+          "lat": -23.6272022,
+          "lon": -46.6618743,
+          "distancia_m": 684
+        }
+      ],
+      "academia": [],
+      "farmacia": [],
+      "parque": [
+        {
+          "nome": "Praça Isaac Grinman",
+          "lat": -23.6206702,
+          "lon": -46.6642168,
+          "distancia_m": 162
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.6196187,
+          "lon": -46.6627544,
+          "distancia_m": 165
+        },
+        {
+          "nome": "canto bom",
+          "lat": -23.6215964,
+          "lon": -46.6650186,
+          "distancia_m": 243
+        },
+        {
+          "nome": "Praça Hussam Eddine Hariri",
+          "lat": -23.6182508,
+          "lon": -46.6613136,
+          "distancia_m": 347
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.6244777,
+          "lon": -46.6649318,
+          "distancia_m": 439
+        }
+      ],
+      "ciclovia": []
+    }
+  },
+  "d40fb83a90cb2f26": {
+    "cached_at": "2026-06-14T18:31:55.014167+00:00",
+    "lat": -23.615,
+    "lon": -46.7191,
+    "pois": {
+      "escola": [
+        {
+          "nome": "EE Professor Homero dos Santos Fortes",
+          "lat": -23.6163269,
+          "lon": -46.723283,
+          "distancia_m": 451
+        },
+        {
+          "nome": "Escola",
+          "lat": -23.6164287,
+          "lon": -46.7234222,
+          "distancia_m": 468
+        },
+        {
+          "nome": "EE Gov. Miguel Arraes",
+          "lat": -23.6162259,
+          "lon": -46.723729,
+          "distancia_m": 491
+        },
+        {
+          "nome": "EMEF Professor Paulo Freire",
+          "lat": -23.6167385,
+          "lon": -46.7236829,
+          "distancia_m": 505
+        },
+        {
+          "nome": "Colégio Crescer Sempre",
+          "lat": -23.6119005,
+          "lon": -46.725679,
+          "distancia_m": 754
+        }
+      ],
+      "mercado": [],
+      "metro": [],
+      "academia": [
+        {
+          "nome": "Academia black.s",
+          "lat": -23.6157312,
+          "lon": -46.7244512,
+          "distancia_m": 551
+        },
+        {
+          "nome": "Academia",
+          "lat": -23.6165618,
+          "lon": -46.7242851,
+          "distancia_m": 556
+        },
+        {
+          "nome": "Brabus Fit - Morumbi",
+          "lat": -23.6173172,
+          "lon": -46.7267687,
+          "distancia_m": 823
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Farmacia",
+          "lat": -23.6167441,
+          "lon": -46.7246526,
+          "distancia_m": 598
+        },
+        {
+          "nome": "Promofarma",
+          "lat": -23.6169566,
+          "lon": -46.7245772,
+          "distancia_m": 599
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Parque",
+          "lat": -23.6141417,
+          "lon": -46.7213872,
+          "distancia_m": 252
+        },
+        {
+          "nome": "Praça do AMA",
+          "lat": -23.6169986,
+          "lon": -46.7211256,
+          "distancia_m": 303
+        },
+        {
+          "nome": "Parque Municipal de Paraisópolis",
+          "lat": -23.6177122,
+          "lon": -46.7201256,
+          "distancia_m": 319
+        },
+        {
+          "nome": "Praça Arduino Jacintho Lotti Filho",
+          "lat": -23.615928,
+          "lon": -46.7158089,
+          "distancia_m": 351
+        },
+        {
+          "nome": "Praça Terezinha Bilia Câmara",
+          "lat": -23.6157805,
+          "lon": -46.7156272,
+          "distancia_m": 364
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Ciclovia",
+          "lat": -23.617335,
+          "lon": -46.7209574,
+          "distancia_m": 321
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.6176738,
+          "lon": -46.7209618,
+          "distancia_m": 353
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.6180862,
+          "lon": -46.7214908,
+          "distancia_m": 421
+        },
+        {
+          "nome": "Calçada Partilhada Avenida Hebe Camargo",
+          "lat": -23.6184816,
+          "lon": -46.7218431,
+          "distancia_m": 477
+        },
+        {
+          "nome": "Calçada Partilhada Avenida Hebe Camargo",
+          "lat": -23.619014,
+          "lon": -46.722655,
+          "distancia_m": 575
+        }
+      ]
+    }
+  },
+  "71bddf23eda44aa9": {
+    "cached_at": "2026-06-14T18:32:12.149522+00:00",
+    "lat": -23.4749,
+    "lon": -46.6105,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Colégio Jardim França",
+          "lat": -23.4753694,
+          "lon": -46.6117943,
+          "distancia_m": 142
+        },
+        {
+          "nome": "Instituto Educacional Santa Joana D'arc",
+          "lat": -23.4745975,
+          "lon": -46.612775,
+          "distancia_m": 234
+        },
+        {
+          "nome": "Escola Estadual Albino César",
+          "lat": -23.4771066,
+          "lon": -46.6066879,
+          "distancia_m": 460
+        },
+        {
+          "nome": "Escola Estadual Professora Luzia de Godoy",
+          "lat": -23.4764535,
+          "lon": -46.6062255,
+          "distancia_m": 469
+        },
+        {
+          "nome": "Colégio Passionista São Paulo da Cruz",
+          "lat": -23.480632,
+          "lon": -46.6074069,
+          "distancia_m": 711
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Trimais",
+          "lat": -23.4787709,
+          "lon": -46.6098954,
+          "distancia_m": 435
+        }
+      ],
+      "metro": [
+        {
+          "nome": "Tucuruvi",
+          "lat": -23.4800747,
+          "lon": -46.6032701,
+          "distancia_m": 935
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.4807864,
+          "lon": -46.6038073,
+          "distancia_m": 946
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Academia gavioes",
+          "lat": -23.4784163,
+          "lon": -46.6100717,
+          "distancia_m": 393
+        },
+        {
+          "nome": "Academia Gaviões",
+          "lat": -23.472199,
+          "lon": -46.6074988,
+          "distancia_m": 429
+        },
+        {
+          "nome": "Smartfit",
+          "lat": -23.4789994,
+          "lon": -46.601952,
+          "distancia_m": 984
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Farmacia",
+          "lat": -23.478344,
+          "lon": -46.609104,
+          "distancia_m": 409
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça João de Moraes Setúbal",
+          "lat": -23.4748441,
+          "lon": -46.6137088,
+          "distancia_m": 327
+        },
+        {
+          "nome": "Praça Mariano de Lima",
+          "lat": -23.4772877,
+          "lon": -46.6130491,
+          "distancia_m": 372
+        },
+        {
+          "nome": "Praça Maciel Baião",
+          "lat": -23.4767172,
+          "lon": -46.6136379,
+          "distancia_m": 378
+        },
+        {
+          "nome": "Praça Viriato Corrêa da Costa",
+          "lat": -23.4715654,
+          "lon": -46.6116107,
+          "distancia_m": 388
+        },
+        {
+          "nome": "Praça Georges Iskandar Gharib",
+          "lat": -23.4714766,
+          "lon": -46.609181,
+          "distancia_m": 404
+        }
+      ],
+      "ciclovia": []
+    }
+  },
+  "6e9e5116d99e953d": {
+    "cached_at": "2026-06-14T18:32:29.274499+00:00",
+    "lat": -23.5893,
+    "lon": -46.6382,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Colégio Madre Cabrini",
+          "lat": -23.5897965,
+          "lon": -46.6363698,
+          "distancia_m": 195
+        },
+        {
+          "nome": "E.E Maestro Fabiano Lozano",
+          "lat": -23.5855852,
+          "lon": -46.6411816,
+          "distancia_m": 513
+        },
+        {
+          "nome": "E.E Brasílio Machado",
+          "lat": -23.5941079,
+          "lon": -46.6343671,
+          "distancia_m": 662
+        },
+        {
+          "nome": "Liceu Pasteur",
+          "lat": -23.5955635,
+          "lon": -46.6388449,
+          "distancia_m": 700
+        },
+        {
+          "nome": "E.E Lazar Segall",
+          "lat": -23.595369,
+          "lon": -46.6341858,
+          "distancia_m": 789
+        }
+      ],
+      "mercado": [],
+      "metro": [
+        {
+          "nome": "Vila Mariana - Linha 1 Azul - Acesso Avenida Domingos de Morais",
+          "lat": -23.5894043,
+          "lon": -46.6352814,
+          "distancia_m": 298
+        },
+        {
+          "nome": "Vila Mariana - Linha 1 Azul -Acesso à Avenida Professor Noé Azevedo, Lado Par",
+          "lat": -23.5891081,
+          "lon": -46.6348609,
+          "distancia_m": 341
+        },
+        {
+          "nome": "Vila Mariana",
+          "lat": -23.5891527,
+          "lon": -46.6346643,
+          "distancia_m": 361
+        },
+        {
+          "nome": "Vila Mariana - Linha 1 Azul - Acesso ao Terminal de Ônibus",
+          "lat": -23.5895291,
+          "lon": -46.6345135,
+          "distancia_m": 377
+        },
+        {
+          "nome": "Vila Mariana - Linha 1 Azul - Acesso à Avenida Professor Noé Azevedo, Lado Ímpar",
+          "lat": -23.5890508,
+          "lon": -46.6344395,
+          "distancia_m": 384
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5833575,
+          "lon": -46.6417182,
+          "distancia_m": 752
+        },
+        {
+          "nome": "Mormaai Centre",
+          "lat": -23.5896396,
+          "lon": -46.6297922,
+          "distancia_m": 858
+        },
+        {
+          "nome": "Conceito Academia",
+          "lat": -23.5854445,
+          "lon": -46.6456771,
+          "distancia_m": 874
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Drogasil",
+          "lat": -23.5863346,
+          "lon": -46.6344267,
+          "distancia_m": 507
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5878276,
+          "lon": -46.6429526,
+          "distancia_m": 511
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça da Bíblia",
+          "lat": -23.5926089,
+          "lon": -46.6382639,
+          "distancia_m": 368
+        },
+        {
+          "nome": "Praça Lasar Segall",
+          "lat": -23.5923977,
+          "lon": -46.6368302,
+          "distancia_m": 372
+        },
+        {
+          "nome": "Praça Doutor Teodoro de Carvalho",
+          "lat": -23.5868945,
+          "lon": -46.6355236,
+          "distancia_m": 382
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5856451,
+          "lon": -46.6356965,
+          "distancia_m": 480
+        },
+        {
+          "nome": "Praça Irmão Leão Antônio",
+          "lat": -23.5859388,
+          "lon": -46.6351244,
+          "distancia_m": 488
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5896943,
+          "lon": -46.6349888,
+          "distancia_m": 330
+        },
+        {
+          "nome": "Ciclovia Avenida Prof. Noé Azevedo",
+          "lat": -23.5902212,
+          "lon": -46.6350758,
+          "distancia_m": 334
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5906517,
+          "lon": -46.6352635,
+          "distancia_m": 335
+        },
+        {
+          "nome": "Ciclovia Avenida Prof. Noé Azevedo",
+          "lat": -23.5894609,
+          "lon": -46.6347585,
+          "distancia_m": 351
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5892657,
+          "lon": -46.6347296,
+          "distancia_m": 354
+        }
+      ]
+    }
+  },
+  "7b121f3bbdecb89a": {
+    "cached_at": "2026-06-14T18:32:36.842074+00:00",
+    "lat": -23.5748,
+    "lon": -46.7283,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Escola Municipal de Ensino Fundamental Desembargador Amorim Lima",
+          "lat": -23.5743968,
+          "lon": -46.7289407,
+          "distancia_m": 79
+        },
+        {
+          "nome": "Colégio Mantovani",
+          "lat": -23.573084,
+          "lon": -46.7276992,
+          "distancia_m": 200
+        },
+        {
+          "nome": "CEI INDIR Maria Teresa de Macedo Costa",
+          "lat": -23.5726748,
+          "lon": -46.7305854,
+          "distancia_m": 332
+        },
+        {
+          "nome": "Escola Municipal de Educação Infantil Emir Macedo Nogueira",
+          "lat": -23.5768519,
+          "lon": -46.7309728,
+          "distancia_m": 355
+        },
+        {
+          "nome": "Colégio Lua Ensino Fundamental",
+          "lat": -23.571719,
+          "lon": -46.7273571,
+          "distancia_m": 356
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Supermercado Violeta",
+          "lat": -23.5736354,
+          "lon": -46.7272152,
+          "distancia_m": 170
+        }
+      ],
+      "metro": [],
+      "academia": [
+        {
+          "nome": "Atmosfera Fitness",
+          "lat": -23.5733324,
+          "lon": -46.7247835,
+          "distancia_m": 394
+        },
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5739559,
+          "lon": -46.7323578,
+          "distancia_m": 424
+        },
+        {
+          "nome": "Studio de Pilates Monica Mendes",
+          "lat": -23.5702105,
+          "lon": -46.7279104,
+          "distancia_m": 512
+        },
+        {
+          "nome": "Academia Gaivota",
+          "lat": -23.5803643,
+          "lon": -46.7322792,
+          "distancia_m": 740
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Farmacia",
+          "lat": -23.5739863,
+          "lon": -46.727564,
+          "distancia_m": 118
+        },
+        {
+          "nome": "Ultrafarma",
+          "lat": -23.5739608,
+          "lon": -46.7274674,
+          "distancia_m": 126
+        },
+        {
+          "nome": "Bifarma",
+          "lat": -23.5740994,
+          "lon": -46.7263959,
+          "distancia_m": 209
+        },
+        {
+          "nome": "Farmacia",
+          "lat": -23.5734337,
+          "lon": -46.7326229,
+          "distancia_m": 466
+        },
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5725053,
+          "lon": -46.7237408,
+          "distancia_m": 530
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Parque",
+          "lat": -23.5740543,
+          "lon": -46.7272189,
+          "distancia_m": 138
+        },
+        {
+          "nome": "Praça Violeta",
+          "lat": -23.5734913,
+          "lon": -46.7275586,
+          "distancia_m": 164
+        },
+        {
+          "nome": "Praça Elis Regina",
+          "lat": -23.5752832,
+          "lon": -46.7298341,
+          "distancia_m": 165
+        },
+        {
+          "nome": "Praça Rotary Club Butantã",
+          "lat": -23.5733606,
+          "lon": -46.7304372,
+          "distancia_m": 270
+        },
+        {
+          "nome": "Praça Elis Regina",
+          "lat": -23.5764515,
+          "lon": -46.7304089,
+          "distancia_m": 283
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Ciclovia",
+          "lat": -23.576699,
+          "lon": -46.7252254,
+          "distancia_m": 378
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5759603,
+          "lon": -46.7212406,
+          "distancia_m": 731
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5759236,
+          "lon": -46.7211461,
+          "distancia_m": 740
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5683749,
+          "lon": -46.7302744,
+          "distancia_m": 742
+        },
+        {
+          "nome": "Avenida Professor Lineu Prestes",
+          "lat": -23.5679974,
+          "lon": -46.7291665,
+          "distancia_m": 762
+        }
+      ]
+    }
+  },
+  "d7dd1bcabcc4d518": {
+    "cached_at": "2026-06-14T18:32:44.862034+00:00",
+    "lat": -23.5021,
+    "lon": -46.622,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Escola Estadual Padre Antônio Vieira",
+          "lat": -23.5016528,
+          "lon": -46.6252565,
+          "distancia_m": 336
+        },
+        {
+          "nome": "Escola de Administração Penitenciária Doutor Luiz Camargo Wolfmann",
+          "lat": -23.5050355,
+          "lon": -46.6211713,
+          "distancia_m": 337
+        },
+        {
+          "nome": "Conservatorio Musical São Paulo",
+          "lat": -23.4994053,
+          "lon": -46.6249188,
+          "distancia_m": 422
+        },
+        {
+          "nome": "Escola de Funileiros",
+          "lat": -23.5061387,
+          "lon": -46.6260003,
+          "distancia_m": 607
+        },
+        {
+          "nome": "Escola Estadual Bueno Aires",
+          "lat": -23.500592,
+          "lon": -46.6162099,
+          "distancia_m": 614
+        }
+      ],
+      "mercado": [],
+      "metro": [
+        {
+          "nome": "Metro",
+          "lat": -23.5026122,
+          "lon": -46.6244336,
+          "distancia_m": 255
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.5025529,
+          "lon": -46.6250515,
+          "distancia_m": 315
+        },
+        {
+          "nome": "Santana",
+          "lat": -23.5024374,
+          "lon": -46.6250887,
+          "distancia_m": 317
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.5091307,
+          "lon": -46.6250811,
+          "distancia_m": 843
+        },
+        {
+          "nome": "Carandiru",
+          "lat": -23.5091285,
+          "lon": -46.6252025,
+          "distancia_m": 847
+        }
+      ],
+      "academia": [
+        {
+          "nome": "C4 gym",
+          "lat": -23.50011,
+          "lon": -46.6196017,
+          "distancia_m": 330
+        },
+        {
+          "nome": "Smarkim gym",
+          "lat": -23.5037281,
+          "lon": -46.6262825,
+          "distancia_m": 473
+        },
+        {
+          "nome": "Academia",
+          "lat": -23.5037161,
+          "lon": -46.6264512,
+          "distancia_m": 488
+        },
+        {
+          "nome": "Outdoor gym station",
+          "lat": -23.5066921,
+          "lon": -46.6173823,
+          "distancia_m": 695
+        },
+        {
+          "nome": "Academia K@2",
+          "lat": -23.500471,
+          "lon": -46.614269,
+          "distancia_m": 809
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5024806,
+          "lon": -46.6234473,
+          "distancia_m": 154
+        },
+        {
+          "nome": "Farmacia",
+          "lat": -23.5027836,
+          "lon": -46.6235226,
+          "distancia_m": 173
+        },
+        {
+          "nome": "Poupafarma",
+          "lat": -23.5029438,
+          "lon": -46.625008,
+          "distancia_m": 321
+        },
+        {
+          "nome": "Ultrafarma Popular",
+          "lat": -23.5030587,
+          "lon": -46.6250211,
+          "distancia_m": 326
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.5006259,
+          "lon": -46.62577,
+          "distancia_m": 418
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Parque",
+          "lat": -23.4994801,
+          "lon": -46.6242618,
+          "distancia_m": 372
+        },
+        {
+          "nome": "Praça Margarida de Albuquerque Gimenez",
+          "lat": -23.4994721,
+          "lon": -46.6246537,
+          "distancia_m": 398
+        },
+        {
+          "nome": "Praça Luzia Leme",
+          "lat": -23.4990684,
+          "lon": -46.6198497,
+          "distancia_m": 402
+        },
+        {
+          "nome": "Praça Tenório de Aguiar",
+          "lat": -23.4984914,
+          "lon": -46.6196278,
+          "distancia_m": 469
+        },
+        {
+          "nome": "Praça Belem da Cachoeira",
+          "lat": -23.4974917,
+          "lon": -46.6210105,
+          "distancia_m": 522
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Rua Duarte de Azevedo",
+          "lat": -23.5010007,
+          "lon": -46.6218011,
+          "distancia_m": 124
+        },
+        {
+          "nome": "Rua Duarte de Azevedo",
+          "lat": -23.5009723,
+          "lon": -46.6229643,
+          "distancia_m": 159
+        },
+        {
+          "nome": "Rua Duarte de Azevedo",
+          "lat": -23.500945,
+          "lon": -46.6240549,
+          "distancia_m": 246
+        },
+        {
+          "nome": "Rua Duarte de Azevedo",
+          "lat": -23.5010699,
+          "lon": -46.6192885,
+          "distancia_m": 299
+        },
+        {
+          "nome": "Ciclovia Avenida Cruzeiro do Sul",
+          "lat": -23.5032002,
+          "lon": -46.6247727,
+          "distancia_m": 308
+        }
+      ]
+    }
+  },
+  "76819ebede19b6b9": {
+    "cached_at": "2026-06-14T18:32:52.673013+00:00",
+    "lat": -23.553,
+    "lon": -46.598,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Instituto de Educação Cruz de Malta",
+          "lat": -23.5539578,
+          "lon": -46.5974149,
+          "distancia_m": 122
+        },
+        {
+          "nome": "Centros de Convivência e Cooperativa (cecco)",
+          "lat": -23.5516671,
+          "lon": -46.5985111,
+          "distancia_m": 157
+        },
+        {
+          "nome": "E.M.E.F. Droutor Fábio da Silva Prado",
+          "lat": -23.5511539,
+          "lon": -46.5988105,
+          "distancia_m": 221
+        },
+        {
+          "nome": "Colegio São Judas",
+          "lat": -23.5551044,
+          "lon": -46.5977501,
+          "distancia_m": 235
+        },
+        {
+          "nome": "Escola Estadual Armando Araújo",
+          "lat": -23.5564603,
+          "lon": -46.5974269,
+          "distancia_m": 389
+        }
+      ],
+      "mercado": [
+        {
+          "nome": "Dia",
+          "lat": -23.5509014,
+          "lon": -46.5949547,
+          "distancia_m": 388
+        }
+      ],
+      "metro": [
+        {
+          "nome": "Bresser-Mooca",
+          "lat": -23.546504,
+          "lon": -46.6069301,
+          "distancia_m": 1162
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.5572097,
+          "lon": -46.6085699,
+          "distancia_m": 1175
+        },
+        {
+          "nome": "Juventus - Mooca",
+          "lat": -23.5580175,
+          "lon": -46.6082755,
+          "distancia_m": 1187
+        }
+      ],
+      "academia": [],
+      "farmacia": [
+        {
+          "nome": "Droga Raia",
+          "lat": -23.5503866,
+          "lon": -46.595662,
+          "distancia_m": 376
+        },
+        {
+          "nome": "UltraFarma Popular",
+          "lat": -23.5565649,
+          "lon": -46.6005174,
+          "distancia_m": 472
+        },
+        {
+          "nome": "Sinete 24Horas",
+          "lat": -23.5551362,
+          "lon": -46.6029411,
+          "distancia_m": 557
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça Maria Cândida Freitas de Oliveira",
+          "lat": -23.5533128,
+          "lon": -46.59858,
+          "distancia_m": 69
+        },
+        {
+          "nome": "Praça Ciro Pontes",
+          "lat": -23.5520683,
+          "lon": -46.5992812,
+          "distancia_m": 167
+        },
+        {
+          "nome": "Praça Ciro Pontes",
+          "lat": -23.5523831,
+          "lon": -46.5995337,
+          "distancia_m": 171
+        },
+        {
+          "nome": "Praça Domingos Mantelli",
+          "lat": -23.5496306,
+          "lon": -46.5964143,
+          "distancia_m": 408
+        },
+        {
+          "nome": "Praça Doutor Pérsio Molina",
+          "lat": -23.5506761,
+          "lon": -46.6011137,
+          "distancia_m": 409
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5520977,
+          "lon": -46.5987341,
+          "distancia_m": 125
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.552102,
+          "lon": -46.5989243,
+          "distancia_m": 137
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5518473,
+          "lon": -46.5993556,
+          "distancia_m": 188
+        },
+        {
+          "nome": "Rua Taquari",
+          "lat": -23.5508816,
+          "lon": -46.5973233,
+          "distancia_m": 245
+        },
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5515854,
+          "lon": -46.5998814,
+          "distancia_m": 248
+        }
+      ]
+    }
+  },
+  "74fc30fbc8f89ea5": {
+    "cached_at": "2026-06-14T18:33:04.852168+00:00",
+    "lat": -23.5195,
+    "lon": -46.541,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Colégio Martins Penna",
+          "lat": -23.5185608,
+          "lon": -46.5409612,
+          "distancia_m": 105
+        },
+        {
+          "nome": "Company Idiomas",
+          "lat": -23.5228528,
+          "lon": -46.5423217,
+          "distancia_m": 396
+        },
+        {
+          "nome": "E.E Esther Frankel Sampaio",
+          "lat": -23.5150229,
+          "lon": -46.542363,
+          "distancia_m": 517
+        },
+        {
+          "nome": "Colégio Luminar",
+          "lat": -23.5164028,
+          "lon": -46.5353523,
+          "distancia_m": 671
+        },
+        {
+          "nome": "E.E. Nossa Senhora da Penha",
+          "lat": -23.5211745,
+          "lon": -46.5477686,
+          "distancia_m": 715
+        }
+      ],
+      "mercado": [],
+      "metro": [],
+      "academia": [
+        {
+          "nome": "Dandy",
+          "lat": -23.5170479,
+          "lon": -46.5456752,
+          "distancia_m": 549
+        },
+        {
+          "nome": "Infitness",
+          "lat": -23.5145706,
+          "lon": -46.5426436,
+          "distancia_m": 573
+        },
+        {
+          "nome": "Smart Fit",
+          "lat": -23.5237624,
+          "lon": -46.5344514,
+          "distancia_m": 819
+        }
+      ],
+      "farmacia": [],
+      "parque": [
+        {
+          "nome": "Praça José Lopes",
+          "lat": -23.5173888,
+          "lon": -46.5449681,
+          "distancia_m": 468
+        },
+        {
+          "nome": "Parque",
+          "lat": -23.5154025,
+          "lon": -46.544026,
+          "distancia_m": 550
+        },
+        {
+          "nome": "Praça Oswaldo Martinelli",
+          "lat": -23.5144823,
+          "lon": -46.5405524,
+          "distancia_m": 560
+        },
+        {
+          "nome": "Praça Satute Vitale",
+          "lat": -23.514761,
+          "lon": -46.5387101,
+          "distancia_m": 576
+        },
+        {
+          "nome": "Praça Doutor Hermenegildo Morbin Júnior",
+          "lat": -23.5166873,
+          "lon": -46.5457826,
+          "distancia_m": 579
+        }
+      ],
+      "ciclovia": [
+        {
+          "nome": "Ciclovia",
+          "lat": -23.5140683,
+          "lon": -46.5464325,
+          "distancia_m": 820
+        }
+      ]
+    }
+  },
+  "2a14ab17a93f670c": {
+    "cached_at": "2026-06-14T18:33:15.834028+00:00",
+    "lat": -23.6534,
+    "lon": -46.7059,
+    "pois": {
+      "escola": [
+        {
+          "nome": "Escola Uniart",
+          "lat": -23.6556953,
+          "lon": -46.7082454,
+          "distancia_m": 350
+        },
+        {
+          "nome": "Escola Estadual Paulo Eiró",
+          "lat": -23.6536526,
+          "lon": -46.7097094,
+          "distancia_m": 389
+        },
+        {
+          "nome": "E.E. Alberto Conte",
+          "lat": -23.6499579,
+          "lon": -46.7070487,
+          "distancia_m": 400
+        },
+        {
+          "nome": "Cursinho Maximize",
+          "lat": -23.6539371,
+          "lon": -46.7012325,
+          "distancia_m": 479
+        },
+        {
+          "nome": "Colégio Adventista de Santo Amaro",
+          "lat": -23.6541515,
+          "lon": -46.6998391,
+          "distancia_m": 623
+        }
+      ],
+      "mercado": [],
+      "metro": [
+        {
+          "nome": "Metro",
+          "lat": -23.6538592,
+          "lon": -46.7077788,
+          "distancia_m": 198
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.6540965,
+          "lon": -46.7077786,
+          "distancia_m": 206
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.6501747,
+          "lon": -46.7040626,
+          "distancia_m": 405
+        },
+        {
+          "nome": "Adolfo Pinheiro",
+          "lat": -23.6500726,
+          "lon": -46.7042057,
+          "distancia_m": 408
+        },
+        {
+          "nome": "Metro",
+          "lat": -23.6500135,
+          "lon": -46.7042874,
+          "distancia_m": 411
+        }
+      ],
+      "academia": [
+        {
+          "nome": "Let's Fit",
+          "lat": -23.6452373,
+          "lon": -46.7017752,
+          "distancia_m": 1000
+        }
+      ],
+      "farmacia": [
+        {
+          "nome": "Drogaria Campeã",
+          "lat": -23.6542277,
+          "lon": -46.707642,
+          "distancia_m": 200
+        },
+        {
+          "nome": "Drogaria São Paulo",
+          "lat": -23.649503,
+          "lon": -46.7042067,
+          "distancia_m": 466
+        },
+        {
+          "nome": "Farmácia Preço Popular",
+          "lat": -23.6495044,
+          "lon": -46.702321,
+          "distancia_m": 566
+        }
+      ],
+      "parque": [
+        {
+          "nome": "Praça Floriano Peixoto",
+          "lat": -23.6513945,
+          "lon": -46.7076205,
+          "distancia_m": 284
+        },
+        {
+          "nome": "Praça Suzana Rodrigues",
+          "lat": -23.6557284,
+          "lon": -46.707736,
+          "distancia_m": 319
+        },
+        {
+          "nome": "Praça Dona Benta Vieira",
+          "lat": -23.6499452,
+          "lon": -46.7055498,
+          "distancia_m": 386
+        },
+        {
+          "nome": "Praça Salim Farah Maluf",
+          "lat": -23.650191,
+          "lon": -46.7078853,
+          "distancia_m": 410
+        },
+        {
+          "nome": "Praça Andréa Dória",
+          "lat": -23.6558235,
+          "lon": -46.7011725,
+          "distancia_m": 552
+        }
+      ],
+      "ciclovia": []
+    }
+  }
+}

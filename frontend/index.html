@@ -1,0 +1,609 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PropVision - IA no Mercado Imobiliario</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --accent: #7c3aed; --accent-light: #a78bfa; --accent-glow: rgba(124,58,237,0.35);
+      --green: #00ff88; --yellow: #fbbf24; --red: #ff4d6d;
+      --navy: #0d1b4b; --dark: #0f0f1a; --card-bg: #1a1a2e;
+      --card-border: rgba(124,58,237,0.2); --text: #e2e8f0; --text-muted: #94a3b8;
+      --radius: 16px; --transition: 0.35s cubic-bezier(0.4,0,0.2,1);
+    }
+    html, body { height: 100%; font-family: 'Inter', system-ui, sans-serif; background: var(--dark); color: var(--text); overflow: hidden; }
+    #onboarding {
+      position: fixed; inset: 0; z-index: 100;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      background: radial-gradient(ellipse 80% 60% at 30% 40%, rgba(124,58,237,0.28) 0%, transparent 70%),
+                  radial-gradient(ellipse 60% 80% at 75% 70%, rgba(13,27,75,0.6) 0%, transparent 70%),
+                  linear-gradient(135deg, #1a0533 0%, #0d1b4b 50%, #0a0f2e 100%);
+      padding: 24px; transition: opacity var(--transition);
+    }
+    #onboarding.hidden { opacity: 0; pointer-events: none; }
+    .ob-logo { display: flex; align-items: center; gap: 10px; margin-bottom: 32px; position: relative; z-index: 1; }
+    .ob-logo-icon { width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, var(--accent), var(--accent-light)); display: flex; align-items: center; justify-content: center; font-size: 1.4rem; box-shadow: 0 0 24px var(--accent-glow); }
+    .ob-logo-text { font-size: 1.6rem; font-weight: 800; background: linear-gradient(135deg, #a78bfa, #e0c3fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .ob-progress { display: flex; gap: 8px; margin-bottom: 28px; position: relative; z-index: 1; }
+    .ob-dot { width: 32px; height: 4px; border-radius: 99px; background: rgba(255,255,255,0.15); transition: background var(--transition), width var(--transition); }
+    .ob-dot.active { background: var(--accent-light); width: 48px; }
+    .ob-dot.done { background: rgba(167,139,250,0.5); }
+    .ob-card { width: 100%; max-width: 520px; background: rgba(26,26,46,0.78); backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px); border: 1px solid rgba(124,58,237,0.25); border-radius: var(--radius); padding: 40px; box-shadow: 0 24px 80px rgba(0,0,0,0.5); position: relative; z-index: 1; }
+    .ob-step { display: none; }
+    .ob-step.active { display: block; animation: fadeInUp 0.4s ease; }
+    @keyframes fadeInUp { from { opacity:0; transform:translateY(16px); } to { opacity:1; transform:translateY(0); } }
+    .ob-title { font-size: 1.5rem; font-weight: 700; margin-bottom: 6px; background: linear-gradient(135deg, #e2e8f0, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .ob-subtitle { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 28px; line-height: 1.6; }
+    .ob-field { margin-bottom: 18px; }
+    .ob-label { font-size: 0.75rem; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 6px; display: block; }
+    .ob-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .ob-input, .ob-select { width: 100%; padding: 11px 14px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 10px; color: var(--text); font-size: 0.9rem; font-family: inherit; outline: none; transition: border-color 0.2s, background 0.2s; }
+    .ob-input:focus, .ob-select:focus { border-color: var(--accent-light); background: rgba(124,58,237,0.1); }
+    .ob-select option { background: #1a1a2e; }
+    .ob-textarea { width: 100%; min-height: 140px; resize: vertical; padding: 14px 16px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 10px; color: var(--text); font-size: 0.9rem; font-family: inherit; line-height: 1.6; outline: none; transition: border-color 0.2s; }
+    .ob-textarea:focus { border-color: var(--accent-light); }
+    .ob-textarea::placeholder { color: rgba(148,163,184,0.5); }
+    .bairros-chips { display: flex; flex-wrap: wrap; gap: 7px; max-height: 120px; overflow-y: auto; padding: 2px 0; }
+    .chip { padding: 5px 12px; border-radius: 99px; font-size: 0.78rem; font-weight: 500; cursor: pointer; user-select: none; border: 1px solid rgba(255,255,255,0.12); background: rgba(255,255,255,0.05); color: var(--text-muted); transition: all 0.15s; }
+    .chip:hover { border-color: var(--accent-light); color: var(--text); }
+    .chip.selected { background: rgba(124,58,237,0.25); border-color: var(--accent-light); color: var(--accent-light); }
+    .ob-btn-primary { width: 100%; padding: 13px; background: linear-gradient(135deg, var(--accent), #6d28d9); border: none; border-radius: 10px; color: white; font-size: 0.95rem; font-weight: 700; font-family: inherit; cursor: pointer; box-shadow: 0 4px 24px var(--accent-glow); transition: opacity 0.2s, transform 0.1s; display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 8px; }
+    .ob-btn-primary:hover { opacity: 0.9; }
+    .ob-btn-primary:active { transform: scale(0.98); }
+    .ob-btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+    .ob-skip { text-align: center; margin-top: 14px; font-size: 0.8rem; color: var(--text-muted); }
+    .ob-skip a { color: var(--accent-light); text-decoration: none; font-weight: 500; cursor: pointer; }
+    .ob-skip a:hover { text-decoration: underline; }
+    .spinner { width: 18px; height: 18px; border: 2px solid rgba(255,255,255,0.3); border-top-color: white; border-radius: 50%; animation: spin 0.7s linear infinite; flex-shrink: 0; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    #results-view { display: none; flex-direction: column; height: 100vh; }
+    #results-view.visible { display: flex; }
+    #navbar { height: 56px; flex-shrink: 0; background: var(--navy); border-bottom: 1px solid rgba(124,58,237,0.2); display: flex; align-items: center; padding: 0 20px; gap: 12px; z-index: 50; }
+    .nav-logo { display: flex; align-items: center; gap: 8px; }
+    .nav-logo-icon { width: 30px; height: 30px; border-radius: 8px; background: linear-gradient(135deg, var(--accent), var(--accent-light)); display: flex; align-items: center; justify-content: center; font-size: 0.9rem; box-shadow: 0 0 12px var(--accent-glow); }
+    .nav-logo-text { font-size: 1rem; font-weight: 800; background: linear-gradient(135deg, #a78bfa, #e0c3fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .nav-status { font-size: 0.75rem; color: var(--text-muted); background: rgba(255,255,255,0.05); border-radius: 99px; padding: 3px 10px; border: 1px solid rgba(255,255,255,0.08); white-space: nowrap; }
+    .nav-spacer { flex: 1; }
+    .nav-btn { padding: 7px 16px; border-radius: 8px; font-size: 0.82rem; font-weight: 600; cursor: pointer; font-family: inherit; transition: all 0.2s; white-space: nowrap; }
+    .nav-btn-outline { background: transparent; border: 1px solid rgba(124,58,237,0.4); color: var(--accent-light); }
+    .nav-btn-outline:hover { background: rgba(124,58,237,0.15); }
+    .nav-btn-primary { background: var(--accent); border: none; color: white; box-shadow: 0 2px 12px var(--accent-glow); }
+    .nav-btn-primary:hover { background: #6d28d9; }
+    #main-panels { display: grid; grid-template-columns: 40% 1fr; height: calc(100vh - 56px); overflow: hidden; }
+    #panel-left { background: #12121f; border-right: 1px solid rgba(124,58,237,0.15); overflow-y: auto; padding: 16px; }
+    #panel-left::-webkit-scrollbar { width: 4px; }
+    #panel-left::-webkit-scrollbar-thumb { background: rgba(124,58,237,0.3); border-radius: 99px; }
+    #map { width: 100%; height: 100%; }
+    .imovel-card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; padding: 16px; margin-bottom: 10px; cursor: pointer; transition: border-color 0.2s, box-shadow 0.2s; }
+    .imovel-card:hover { border-color: rgba(124,58,237,0.5); box-shadow: 0 4px 20px rgba(0,0,0,0.3); }
+    .imovel-card.active { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-glow), 0 8px 32px rgba(0,0,0,0.4); }
+    .card-img { width: 100%; height: 90px; object-fit: cover; border-radius: 8px; margin-bottom: 12px; background: rgba(255,255,255,0.05); }
+    .card-top { display: flex; align-items: flex-start; gap: 12px; }
+    .card-rank-badge { flex-shrink: 0; width: 32px; height: 32px; border-radius: 8px; background: linear-gradient(135deg, var(--accent), #6d28d9); display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 800; color: white; }
+    .card-info { flex: 1; min-width: 0; }
+    .card-name { font-size: 0.9rem; font-weight: 700; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .card-bairro { font-size: 0.75rem; color: var(--text-muted); margin-top: 2px; }
+    .score-circle { flex-shrink: 0; width: 44px; height: 44px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 900; border: 3px solid; }
+    .score-circle.high { color: var(--green); border-color: var(--green); background: rgba(0,255,136,0.08); }
+    .score-circle.mid  { color: var(--yellow); border-color: var(--yellow); background: rgba(251,191,36,0.08); }
+    .score-circle.low  { color: var(--red); border-color: var(--red); background: rgba(255,77,109,0.08); }
+    .card-bar-wrap { margin: 10px 0 8px; }
+    .card-bar-track { height: 5px; background: rgba(255,255,255,0.07); border-radius: 99px; overflow: hidden; }
+    .card-bar-fill { height: 100%; border-radius: 99px; transition: width 0.7s ease; }
+    .card-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+    .card-meta-tag { font-size: 0.72rem; color: var(--text-muted); background: rgba(255,255,255,0.05); border-radius: 6px; padding: 3px 8px; border: 1px solid rgba(255,255,255,0.07); }
+    .card-meta-tag strong { color: var(--text); }
+    .card-breakdown { display: none; padding-top: 10px; border-top: 1px solid rgba(255,255,255,0.06); }
+    .imovel-card.active .card-breakdown { display: block; animation: fadeIn 0.3s; }
+    @keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+    .bd-summary { font-size: 0.78rem; color: var(--text-muted); font-style: italic; margin-bottom: 8px; line-height: 1.5; }
+    .bd-list { list-style: none; }
+    .bd-list li { font-size: 0.76rem; display: flex; gap: 6px; padding: 2px 0; line-height: 1.4; }
+    .bd-plus { color: var(--green); flex-shrink: 0; font-weight: 700; }
+    .bd-minus { color: var(--red); flex-shrink: 0; font-weight: 700; }
+    .card-link { display: inline-block; margin-top: 8px; font-size: 0.72rem; color: var(--accent-light); text-decoration: none; }
+    .card-link:hover { text-decoration: underline; }
+    .panel-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 220px; gap: 12px; color: var(--text-muted); text-align: center; padding: 32px; }
+    .panel-empty .big { font-size: 2.5rem; }
+    .panel-empty p { font-size: 0.83rem; line-height: 1.6; }
+    #drawer-overlay { position: fixed; inset: 0; z-index: 1000; background: rgba(0,0,0,0.55); backdrop-filter: blur(4px); opacity: 0; pointer-events: none; transition: opacity var(--transition); }
+    #drawer-overlay.open { opacity: 1; pointer-events: all; }
+    #filter-drawer { position: fixed; top: 0; right: 0; bottom: 0; z-index: 1001; width: 380px; max-width: 95vw; background: #16162a; border-left: 1px solid rgba(124,58,237,0.25); display: flex; flex-direction: column; transform: translateX(100%); transition: transform var(--transition); box-shadow: -20px 0 60px rgba(0,0,0,0.5); }
+    #filter-drawer.open { transform: translateX(0); }
+    .drawer-header { padding: 20px 20px 16px; border-bottom: 1px solid rgba(255,255,255,0.06); display: flex; align-items: center; justify-content: space-between; flex-shrink: 0; }
+    .drawer-title { font-size: 1rem; font-weight: 700; }
+    .drawer-close { width: 32px; height: 32px; border-radius: 8px; background: rgba(255,255,255,0.06); border: none; color: var(--text); cursor: pointer; font-size: 1rem; display: flex; align-items: center; justify-content: center; }
+    .drawer-close:hover { background: rgba(255,255,255,0.12); }
+    .drawer-body { flex: 1; overflow-y: auto; padding: 20px; }
+    .drawer-footer { padding: 16px 20px; border-top: 1px solid rgba(255,255,255,0.06); flex-shrink: 0; }
+    .d-field { margin-bottom: 16px; }
+    .d-label { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); margin-bottom: 6px; display: block; }
+    .d-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .d-input, .d-select, .d-textarea { width: 100%; padding: 9px 12px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; color: var(--text); font-size: 0.85rem; font-family: inherit; outline: none; transition: border-color 0.2s; }
+    .d-input:focus, .d-select:focus, .d-textarea:focus { border-color: var(--accent-light); }
+    .d-select option { background: #1a1a2e; }
+    .d-textarea { min-height: 90px; resize: vertical; line-height: 1.5; }
+    .d-textarea::placeholder { color: rgba(148,163,184,0.4); }
+    .leaflet-popup-content-wrapper { background: #1e1e35 !important; color: var(--text) !important; border: 1px solid rgba(124,58,237,0.3) !important; border-radius: 10px !important; box-shadow: 0 8px 32px rgba(0,0,0,0.6) !important; }
+    .leaflet-popup-tip { background: #1e1e35 !important; }
+    .leaflet-popup-content { margin: 12px 14px !important; font-size: 0.82rem !important; }
+    .leaflet-tooltip { background: #1e1e35 !important; color: var(--text) !important; border: 1px solid rgba(124,58,237,0.3) !important; border-radius: 6px !important; font-size: 0.74rem !important; padding: 4px 9px !important; }
+    ::-webkit-scrollbar { width: 4px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(124,58,237,0.3); border-radius: 99px; }
+    @media (max-width: 768px) { #main-panels { grid-template-columns: 1fr; grid-template-rows: 45vh 1fr; } #filter-drawer { width: 100%; } .ob-card { padding: 28px 22px; } }
+    /* ── Refine Button & Popup ── */
+    #refine-btn { position: fixed; bottom: 28px; right: 28px; z-index: 800; display: none; padding: 11px 18px; background: linear-gradient(135deg, var(--accent), #6d28d9); border: none; border-radius: 99px; color: white; font-size: 0.85rem; font-weight: 700; font-family: inherit; cursor: pointer; box-shadow: 0 4px 24px var(--accent-glow), 0 2px 8px rgba(0,0,0,.4); transition: opacity 0.2s, transform 0.15s; display: none; align-items: center; gap: 7px; white-space: nowrap; }
+    #refine-btn:hover { opacity: 0.9; transform: translateY(-2px); }
+    #refine-btn:active { transform: scale(0.97); }
+    #refine-popup { position: fixed; bottom: 84px; right: 28px; z-index: 810; width: 310px; background: var(--card-bg); border: 1px solid var(--accent); border-radius: var(--radius); box-shadow: 0 8px 40px var(--accent-glow), 0 12px 40px rgba(0,0,0,.6); padding: 20px; transform-origin: bottom right; transition: opacity 0.2s ease, transform 0.2s ease; }
+    #refine-popup.hidden { opacity: 0; pointer-events: none; transform: scale(0.92) translateY(6px); }
+    .refine-popup-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+    .refine-popup-title { font-size: 0.9rem; font-weight: 700; background: linear-gradient(135deg, #e2e8f0, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .refine-popup-close { width: 26px; height: 26px; border-radius: 6px; background: rgba(255,255,255,0.07); border: none; color: var(--text-muted); cursor: pointer; font-size: 0.85rem; display: flex; align-items: center; justify-content: center; transition: background 0.15s; }
+    .refine-popup-close:hover { background: rgba(255,255,255,0.14); color: var(--text); }
+    #refine-query { width: 100%; min-height: 96px; resize: vertical; padding: 11px 13px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 10px; color: var(--text); font-size: 0.85rem; font-family: inherit; line-height: 1.6; outline: none; transition: border-color 0.2s; margin-bottom: 12px; }
+    #refine-query:focus { border-color: var(--accent-light); background: rgba(124,58,237,0.08); }
+    #refine-query::placeholder { color: rgba(148,163,184,0.45); }
+    #refine-submit { width: 100%; padding: 10px; background: linear-gradient(135deg, var(--accent), #6d28d9); border: none; border-radius: 9px; color: white; font-size: 0.87rem; font-weight: 700; font-family: inherit; cursor: pointer; box-shadow: 0 2px 14px var(--accent-glow); transition: opacity 0.2s; display: flex; align-items: center; justify-content: center; gap: 7px; }
+    #refine-submit:hover { opacity: 0.9; }
+    #refine-submit:disabled { opacity: 0.5; cursor: not-allowed; }
+  </style>
+</head>
+<body>
+
+<!-- ONBOARDING -->
+<div id="onboarding">
+  <div class="ob-logo">
+    <div class="ob-logo-icon">&#x1F3E0;</div>
+    <div class="ob-logo-text">PropVision</div>
+  </div>
+  <div class="ob-progress">
+    <div class="ob-dot active" id="dot-1"></div>
+    <div class="ob-dot" id="dot-2"></div>
+  </div>
+  <div class="ob-card">
+    <div class="ob-step active" id="step-1">
+      <div class="ob-title">Encontre seu imovel ideal</div>
+      <div class="ob-subtitle">Defina seus criterios basicos. Voce pode ajustar depois a qualquer momento.</div>
+      <div class="ob-field">
+        <label class="ob-label">Faixa de preco (R$)</label>
+        <div class="ob-row">
+          <input class="ob-input" type="number" id="ob-preco-min" placeholder="Minimo" min="0" step="500" />
+          <input class="ob-input" type="number" id="ob-preco-max" placeholder="Maximo" min="0" step="500" />
+        </div>
+      </div>
+      <div class="ob-field">
+        <div class="ob-row">
+          <div>
+            <label class="ob-label">Quartos (min)</label>
+            <select class="ob-select" id="ob-quartos">
+              <option value="">Qualquer</option>
+              <option value="1">1+</option><option value="2">2+</option>
+              <option value="3">3+</option><option value="4">4+</option>
+            </select>
+          </div>
+          <div>
+            <label class="ob-label">Modalidade</label>
+            <select class="ob-select" id="ob-modalidade">
+              <option value="">Qualquer</option>
+              <option value="aluguel">Aluguel</option>
+              <option value="venda">Venda</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="ob-field">
+        <label class="ob-label">Bairros desejados</label>
+        <div class="bairros-chips" id="ob-bairros-chips"></div>
+      </div>
+      <button class="ob-btn-primary" onclick="goStep2()">Continuar &rarr;</button>
+      <div class="ob-skip"><a onclick="goStep2()">Pular esta etapa</a></div>
+    </div>
+    <div class="ob-step" id="step-2">
+      <div class="ob-title">Como e a sua rotina?</div>
+      <div class="ob-subtitle">Descreva onde trabalha, se tem filhos, como prefere se locomover. A IA vai ranquear os imoveis com base nisso.</div>
+      <div class="ob-field">
+        <textarea class="ob-textarea" id="ob-query"
+          placeholder="Ex: Trabalho na Faria Lima de metro, tenho filho pequeno e preciso de escola publica proxima. Gosto de fazer mercado a pe."
+        ></textarea>
+      </div>
+      <button class="ob-btn-primary" id="ob-btn-analyze" onclick="startAnalysis(false)">
+        <span id="ob-btn-text">&#10024; Analisar com IA</span>
+      </button>
+      <div class="ob-skip"><a onclick="startAnalysis(true)">Pular &mdash; rankear so pelos filtros</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- RESULTS VIEW -->
+<div id="results-view">
+  <nav id="navbar">
+    <div class="nav-logo">
+      <div class="nav-logo-icon">&#x1F3E0;</div>
+      <div class="nav-logo-text">PropVision</div>
+    </div>
+    <div class="nav-status" id="nav-status">Pronto</div>
+    <div class="nav-spacer"></div>
+    <button class="nav-btn nav-btn-outline" onclick="openDrawer()">&#9881; Ajustar filtros</button>
+    <button class="nav-btn nav-btn-primary" onclick="showOnboarding()" style="margin-left:8px">Nova busca</button>
+  </nav>
+  <div id="main-panels">
+    <div id="panel-left">
+      <div class="panel-empty" id="panel-empty">
+        <div class="big">&#127963;</div>
+        <p>Os imoveis ranqueados aparecerao aqui apos a analise.</p>
+      </div>
+      <div id="cards-list"></div>
+    </div>
+    <div id="map"></div>
+  </div>
+  <!-- Refine floating button -->
+  <button id="refine-btn" onclick="openRefinePopup()">&#10024; Refinar busca</button>
+  <!-- Refine popup -->
+  <div id="refine-popup" class="hidden">
+    <div class="refine-popup-header">
+      <span class="refine-popup-title">Refinar analise</span>
+      <button class="refine-popup-close" onclick="closeRefinePopup()">&#10005;</button>
+    </div>
+    <textarea id="refine-query" placeholder="Ex: prefiro bairros com vida noturna, preciso de metro proximo, tenho cachorro..."></textarea>
+    <button id="refine-submit" onclick="submitRefine()">&#10024; Analisar com IA</button>
+  </div>
+</div>
+
+<!-- FILTER DRAWER -->
+<div id="drawer-overlay" onclick="closeDrawer()"></div>
+<div id="filter-drawer">
+  <div class="drawer-header">
+    <div class="drawer-title">Ajustar filtros</div>
+    <button class="drawer-close" onclick="closeDrawer()">&#10005;</button>
+  </div>
+  <div class="drawer-body">
+    <div class="d-field">
+      <label class="d-label">Faixa de preco (R$)</label>
+      <div class="d-row">
+        <input class="d-input" type="number" id="d-preco-min" placeholder="Minimo" min="0" step="500" />
+        <input class="d-input" type="number" id="d-preco-max" placeholder="Maximo" min="0" step="500" />
+      </div>
+    </div>
+    <div class="d-field">
+      <div class="d-row">
+        <div>
+          <label class="d-label">Quartos (min)</label>
+          <select class="d-select" id="d-quartos">
+            <option value="">Qualquer</option>
+            <option value="1">1+</option><option value="2">2+</option>
+            <option value="3">3+</option><option value="4">4+</option>
+          </select>
+        </div>
+        <div>
+          <label class="d-label">Modalidade</label>
+          <select class="d-select" id="d-modalidade">
+            <option value="">Qualquer</option>
+            <option value="aluguel">Aluguel</option>
+            <option value="venda">Venda</option>
+          </select>
+        </div>
+      </div>
+    </div>
+    <div class="d-field">
+      <label class="d-label">Bairros</label>
+      <div class="bairros-chips" id="d-bairros-chips"></div>
+    </div>
+    <div class="d-field" style="margin-top:20px">
+      <label class="d-label">Descricao do perfil</label>
+      <textarea class="d-textarea" id="d-query" placeholder="Ex: Trabalho na Paulista, prefiro metro, filho em escola publica..."></textarea>
+    </div>
+  </div>
+  <div class="drawer-footer">
+    <button class="ob-btn-primary" id="d-btn-apply" onclick="reapplyAnalysis()">
+      <span id="d-btn-text">Reaplicar analise</span>
+    </button>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+// MAP
+const map = L.map('map', {zoomControl:true}).setView([-23.5505,-46.6333],12);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',{
+  attribution:'(c) OpenStreetMap (c) CARTO', subdomains:'abcd', maxZoom:20,
+}).addTo(map);
+
+// STATE
+let resultadosAtuais=[],marcadoresImoveis={},marcadoresPois=[],linhasPois=[],activeCardId=null;
+let currentSource='sp';
+const bairrosSel=new Set(), drawerBairros=new Set();
+
+
+const BAIRROS_SP=['Pinheiros','Vila Madalena','Perdizes','Consolacao','Itaim Bibi','Moema','Brooklin','Bela Vista','Higienopolis','Jardins','Lapa'];
+
+function getApiBase(){const o=window.location.origin;return(o.includes('localhost')||o.includes('127.0.0.1'))?'http://localhost:8000':o;}
+
+function renderChips(cid,lista,sel){
+  const c=document.getElementById(cid);if(!c)return;
+  c.innerHTML=(lista||BAIRROS_SP).map(b=>{
+    const s=sel.has(b)?'selected':'',safe=b.replace(/'/g,"\\'");
+    return `<span class="chip ${s}" onclick="toggleChip(this,'${safe}','${cid}')">${b}</span>`;
+  }).join('');
+}
+function toggleChip(el,b,cid){
+  const set=cid.startsWith('d-')?drawerBairros:bairrosSel;
+  if(set.has(b)){set.delete(b);el.classList.remove('selected');}
+  else{set.add(b);el.classList.add('selected');}
+}
+async function loadBairros(src){
+  try{
+    const r=await fetch(getApiBase()+'/bairros?source='+src);
+    if(!r.ok)throw new Error();
+    const d=await r.json();
+    renderChips('ob-bairros-chips',d.bairros,bairrosSel);
+    renderChips('d-bairros-chips',d.bairros,drawerBairros);
+  }catch{
+    renderChips('ob-bairros-chips',BAIRROS_SP,bairrosSel);
+    renderChips('d-bairros-chips',BAIRROS_SP,drawerBairros);
+  }
+}
+
+function setStep(n){
+  document.querySelectorAll('.ob-step').forEach(s=>s.classList.remove('active'));
+  document.getElementById('step-'+n).classList.add('active');
+  document.querySelectorAll('.ob-dot').forEach((d,i)=>{
+    d.classList.remove('active','done');
+    if(i+1<n)d.classList.add('done');
+    if(i+1===n)d.classList.add('active');
+  });
+}
+function goStep2(){setStep(2);}
+function showOnboarding(){
+  setStep(1);
+  document.getElementById('onboarding').classList.remove('hidden');
+  document.getElementById('results-view').classList.remove('visible');
+  document.getElementById('refine-btn').style.display='none';
+  closeRefinePopup();
+}
+
+function collectFiltros(pfx){
+  const g=id=>document.getElementById(id)?document.getElementById(id).value:'';
+  const pmin=g(pfx+'-preco-min'),pmax=g(pfx+'-preco-max'),q=g(pfx+'-quartos'),mod=g(pfx+'-modalidade');
+  const set=pfx==='ob'?bairrosSel:drawerBairros;
+  const f={};
+  if(pmin)f.preco_min=parseInt(pmin);
+  if(pmax)f.preco_max=parseInt(pmax);
+  if(q)f.quartos=parseInt(q);
+  if(mod)f.modalidade=mod;
+  if(set.size)f.bairros=Array.from(set);
+  return f;
+}
+
+async function startAnalysis(skipQuery){
+  const btn=document.getElementById('ob-btn-analyze'),txt=document.getElementById('ob-btn-text');
+  btn.disabled=true;txt.innerHTML='<div class="spinner"></div> Analisando...';
+  const query=skipQuery?'':(document.getElementById('ob-query').value.trim());
+  await runAnalysis(collectFiltros('ob'),query);
+  btn.disabled=false;txt.innerHTML='&#10024; Analisar com IA';
+}
+async function reapplyAnalysis(){
+  const btn=document.getElementById('d-btn-apply'),txt=document.getElementById('d-btn-text');
+  btn.disabled=true;txt.innerHTML='<div class="spinner"></div> Analisando...';
+  drawerBairros.clear();
+  document.querySelectorAll('#d-bairros-chips .chip.selected').forEach(el=>drawerBairros.add(el.textContent.trim()));
+  closeDrawer();
+  await runAnalysis(collectFiltros('d'),document.getElementById('d-query').value.trim());
+  btn.disabled=false;txt.textContent='Reaplicar analise';
+}
+async function runAnalysis(filtros,query){
+  document.getElementById('onboarding').classList.add('hidden');
+  document.getElementById('results-view').classList.add('visible');
+  // Leaflet foi inicializado com container oculto (display:none) — força recalculo do tamanho
+  setTimeout(function(){ map.invalidateSize(); }, 50);
+  const pe=document.getElementById('panel-empty');
+  pe.style.display='flex';
+  pe.innerHTML='<div class="big"><div class="spinner" style="width:36px;height:36px;border-width:3px"></div></div><p>Buscando POIs e calculando scores...<br><span style="font-size:0.72rem;opacity:0.6">Isso pode levar alguns segundos</span></p>';
+  document.getElementById('cards-list').innerHTML='';
+  document.getElementById('nav-status').textContent='Analisando...';
+  clearMap();
+  try{
+    const resp=await fetch(getApiBase()+'/analyze',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({filtros,query,source:currentSource}),
+    });
+    if(!resp.ok){const e=await resp.json().catch(()=>({detail:resp.statusText}));throw new Error(e.detail||'Erro');}
+    const data=await resp.json();
+    resultadosAtuais=data.resultados||[];
+    renderCards(resultadosAtuais);
+    renderMapMarkers(resultadosAtuais);
+    document.getElementById('nav-status').textContent=data.total_encontrados+' de '+data.total_filtrados+' filtrado(s)';
+    if(resultadosAtuais.length)setTimeout(()=>selectCard(resultadosAtuais[0].id),600);
+  }catch(err){
+    pe.innerHTML='<div class="big">&#9888;</div><p><strong>Erro na analise</strong><br>'+err.message+'</p>';
+    document.getElementById('nav-status').textContent='Erro';
+  }
+}
+
+function scoreColor(s){return s>=70?'#00ff88':s>=40?'#fbbf24':'#ff4d6d';}
+function scoreClass(s){return s>=70?'high':s>=40?'mid':'low';}
+
+function renderCards(res){
+  const empty=document.getElementById('panel-empty'),list=document.getElementById('cards-list');
+  const refineBtn=document.getElementById('refine-btn');
+  if(!res.length){
+    empty.style.display='flex';
+    empty.innerHTML='<div class="big">&#128533;</div><p>Nenhum imovel encontrou os criterios.<br>Tente ampliar os filtros.</p>';
+    list.innerHTML='';return;
+  }
+  refineBtn.style.display='flex';
+  empty.style.display='none';
+  list.innerHTML=res.map((im,i)=>{
+    const score=im.score||0,cls=scoreClass(score),color=scoreColor(score);
+    const bd=im.breakdown||{};
+    const pos=(bd.pontos_positivos||[]).slice(0,2),neg=(bd.pontos_negativos||[]).slice(0,2);
+    const img=(im.imagens||[])[0]||null;
+    const pl=im.modalidade==='venda'?'R$ '+(im.preco||0).toLocaleString('pt-BR'):'R$ '+(im.preco||0).toLocaleString('pt-BR')+'/mes';
+    const posH=pos.map(p=>`<li><span class="bd-plus">+</span>${p}</li>`).join('');
+    const negH=neg.map(n=>`<li><span class="bd-minus">-</span>${n}</li>`).join('');
+    const link=im.link?`<a class="card-link" href="${im.link}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Ver anuncio &#8599;</a>`:'';
+    const city=(im.city&&im.city!=='Sao Paulo')?' - '+im.city:'';
+    const sid=im.id.replace(/'/g,"\\'");
+    return `<div class="imovel-card" id="card-${im.id}" onclick="selectCard('${sid}')">
+      ${img?`<img class="card-img" src="${img}" alt="" loading="lazy" onerror="this.style.display='none'" />`:''}
+      <div class="card-top">
+        <div class="card-rank-badge">${i+1}</div>
+        <div class="card-info"><div class="card-name">${im.nome}</div><div class="card-bairro">&#128205; ${im.bairro}${city}</div></div>
+        <div class="score-circle ${cls}">${score}</div>
+      </div>
+      <div class="card-bar-wrap"><div class="card-bar-track"><div class="card-bar-fill" style="width:${score}%;background:${color}"></div></div></div>
+      <div class="card-meta">
+        <span class="card-meta-tag"><strong>${pl}</strong></span>
+        <span class="card-meta-tag">&#127956; <strong>${im.quartos}</strong> qts</span>
+        ${im.area_m2?`<span class="card-meta-tag">&#128208; <strong>${im.area_m2}</strong> m2</span>`:''}
+      </div>
+      <div class="card-breakdown">
+        ${bd.resumo?`<div class="bd-summary">"${bd.resumo}"</div>`:''}
+        <ul class="bd-list">${posH}${negH}</ul>
+        ${link}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+const POI_CFG={
+  escola:{emoji:'&#127979;',color:'#60a5fa'},mercado:{emoji:'&#128722;',color:'#fb923c'},
+  metro:{emoji:'&#128647;',color:'#a78bfa'},academia:{emoji:'&#127947;',color:'#f472b6'},
+  farmacia:{emoji:'&#128138;',color:'#34d399'},
+};
+function propIcon(score,rank){
+  const c=scoreColor(score);
+  return L.divIcon({
+    html:`<div style="background:${c};color:#0f0f1a;border-radius:50% 50% 50% 0;transform:rotate(-45deg);width:38px;height:38px;display:flex;align-items:center;justify-content:center;border:3px solid #0f0f1a;box-shadow:0 0 12px ${c}99,0 3px 10px rgba(0,0,0,.6)"><span style="transform:rotate(45deg);font-size:.72rem;font-weight:900">${rank}</span></div>`,
+    className:'',iconSize:[38,38],iconAnchor:[19,38],popupAnchor:[0,-42],
+  });
+}
+function poiIcon(cat){
+  const cfg=POI_CFG[cat]||{emoji:'&#128205;',color:'#94a3b8'};
+  return L.divIcon({
+    html:`<div style="background:${cfg.color};color:#0f0f1a;border-radius:50%;width:26px;height:26px;display:flex;align-items:center;justify-content:center;font-size:13px;border:2px solid #0f0f1a;box-shadow:0 0 8px ${cfg.color}88">${cfg.emoji}</div>`,
+    className:'',iconSize:[26,26],iconAnchor:[13,13],
+  });
+}
+function clearMap(){Object.values(marcadoresImoveis).forEach(m=>map.removeLayer(m));clearPois();marcadoresImoveis={};}
+function clearPois(){marcadoresPois.forEach(m=>map.removeLayer(m));linhasPois.forEach(l=>map.removeLayer(l));marcadoresPois=[];linhasPois=[];}
+function renderMapMarkers(res){
+  clearMap();if(!res.length)return;
+  const bounds=[];
+  res.forEach((im,i)=>{
+    if(!im.lat||!im.lon)return;
+    const m=L.marker([im.lat,im.lon],{icon:propIcon(im.score||0,i+1)}).addTo(map)
+      .bindTooltip(`<strong>#${i+1} ${im.nome}</strong><br>Score: ${im.score||0}/100`,{direction:'top'});
+    m.on('click',()=>selectCard(im.id));
+    marcadoresImoveis[im.id]=m;bounds.push([im.lat,im.lon]);
+  });
+  if(bounds.length)map.fitBounds(bounds,{padding:[48,48]});
+}
+function showPois(imovel){
+  clearPois();
+  Object.entries(imovel.pois||{}).forEach(([cat,lista])=>{
+    (lista||[]).forEach(poi=>{
+      if(!poi.lat||!poi.lon)return;
+      const cfg=POI_CFG[cat]||{emoji:'&#128205;',color:'#94a3b8'};
+      const m=L.marker([poi.lat,poi.lon],{icon:poiIcon(cat)}).addTo(map)
+        .bindTooltip(`${cfg.emoji} <strong>${poi.nome}</strong><br>${poi.distancia_m}m`,{direction:'top'});
+      marcadoresPois.push(m);
+      const l=L.polyline([[imovel.lat,imovel.lon],[poi.lat,poi.lon]],{color:cfg.color,weight:1.5,dashArray:'5 8',opacity:.65}).addTo(map);
+      linhasPois.push(l);
+    });
+  });
+}
+function selectCard(id){
+  if(activeCardId){document.getElementById('card-'+activeCardId)?.classList.remove('active');marcadoresImoveis[activeCardId]?.setZIndexOffset(0);}
+  activeCardId=id;
+  const card=document.getElementById('card-'+id);
+  if(card){card.classList.add('active');card.scrollIntoView({behavior:'smooth',block:'nearest'});}
+  const marker=marcadoresImoveis[id];
+  if(marker){marker.setZIndexOffset(1000);map.setView(marker.getLatLng(),15,{animate:true});}
+  const imovel=resultadosAtuais.find(r=>r.id===id);
+  if(imovel)showPois(imovel);
+}
+function openDrawer(){document.getElementById('filter-drawer').classList.add('open');document.getElementById('drawer-overlay').classList.add('open');}
+function closeDrawer(){document.getElementById('filter-drawer').classList.remove('open');document.getElementById('drawer-overlay').classList.remove('open');}
+function openRefinePopup(){
+  const popup=document.getElementById('refine-popup');
+  popup.classList.remove('hidden');
+  document.getElementById('refine-query').focus();
+  setTimeout(()=>document.addEventListener('click',_refineOutsideClick),0);
+}
+function closeRefinePopup(){
+  document.getElementById('refine-popup').classList.add('hidden');
+  document.removeEventListener('click',_refineOutsideClick);
+}
+function _refineOutsideClick(e){
+  const popup=document.getElementById('refine-popup'),btn=document.getElementById('refine-btn');
+  if(!popup.contains(e.target)&&!btn.contains(e.target))closeRefinePopup();
+}
+async function submitRefine(){
+  const query=document.getElementById('refine-query').value.trim();
+  if(!query)return;
+  console.log('[PropVision] submitRefine v2 — query:', query);
+  console.log('[PropVision] chamando /analyze/refine (filtros no backend)');
+  const submitBtn=document.getElementById('refine-submit');
+  submitBtn.disabled=true;
+  submitBtn.innerHTML='<div class="spinner"></div> Analisando...';
+  closeRefinePopup();
+  document.getElementById('refine-query').value='';
+  try{
+    // Exibe loading nos resultados
+    document.getElementById('cards-list').innerHTML='';
+    const pe=document.getElementById('panel-empty');
+    pe.style.display='flex';
+    pe.innerHTML='<div class="big"><div class="spinner" style="width:36px;height:36px;border-width:3px"></div></div><p>Refinando analise...<br><span style="font-size:0.72rem;opacity:0.6">Isso pode levar alguns segundos</span></p>';
+    document.getElementById('nav-status').textContent='Refinando...';
+    clearMap();
+    const url=getApiBase()+'/analyze/refine';
+    console.log('[PropVision] POST', url, JSON.stringify({query}));
+    const resp=await fetch(url,{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({query}),
+    });
+    if(!resp.ok){const e=await resp.json().catch(()=>({detail:resp.statusText}));throw new Error(e.detail||'Erro');}
+    const data=await resp.json();
+    resultadosAtuais=data.resultados||[];
+    renderCards(resultadosAtuais);
+    renderMapMarkers(resultadosAtuais);
+    document.getElementById('nav-status').textContent=data.total_encontrados+' de '+data.total_filtrados+' filtrado(s)';
+    if(resultadosAtuais.length)setTimeout(()=>selectCard(resultadosAtuais[0].id),600);
+  }catch(err){
+    document.getElementById('panel-empty').innerHTML='<div class="big">&#9888;</div><p><strong>Erro no refinamento</strong><br>'+err.message+'</p>';
+    document.getElementById('nav-status').textContent='Erro';
+  }finally{
+    submitBtn.disabled=false;
+    submitBtn.innerHTML='&#10024; Analisar com IA';
+  }
+}
+async function loadInitialMarkers(){
+  try{
+    const resp=await fetch(getApiBase()+'/imoveis?source='+currentSource);
+    if(!resp.ok)return;
+    const imoveis=await resp.json();
+    const valid=imoveis.filter(i=>i.lat&&i.lon);
+    valid.forEach((im,i)=>{
+      const icon=L.divIcon({
+        html:`<div style="background:rgba(124,58,237,.7);border-radius:50%;width:16px;height:16px;border:2px solid rgba(167,139,250,.8);box-shadow:0 0 8px rgba(124,58,237,.5)"></div>`,
+        className:'',iconSize:[16,16],iconAnchor:[8,8],popupAnchor:[0,-12],
+      });
+      L.marker([im.lat,im.lon],{icon}).addTo(map).bindTooltip(im.nome,{direction:'top'});
+    });
+    if(valid.length)map.fitBounds(valid.map(i=>[i.lat,i.lon]),{padding:[30,30]});
+  }catch(e){}
+}
+document.getElementById('ob-query').addEventListener('keydown',e=>{if(e.ctrlKey&&e.key==='Enter')startAnalysis(false);});
+loadBairros(currentSource);
+loadInitialMarkers();
+</script>
+</body>
+</html>

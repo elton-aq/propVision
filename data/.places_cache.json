@@ -1,0 +1,44 @@
+{
+  "nom:ibirapuera:são paulo": {
+    "lat": -23.5769519,
+    "lon": -46.6546353,
+    "display_name": "Ibirapuera, Rua Manuel da Nóbrega, Moema, São Paulo, Região Sudeste, 01401-001, Brasil",
+    "sim_score": 1.0,
+    "fonte": "nominatim"
+  },
+  "nom:usp:são paulo": {
+    "lat": -21.1590012,
+    "lon": -47.856698,
+    "display_name": "USP Ribeirão Preto, 3900, Avenida Bandeirantes, Jardim Recreio, Ribeirão Preto, São Paulo, Região Sudeste, 14040-900, Br",
+    "sim_score": 1.0,
+    "fonte": "nominatim"
+  },
+  "nom:usp butanta:são paulo": {
+    "lat": -23.5597692,
+    "lon": -46.7220744,
+    "display_name": "Museu de Arte Contemporânea da Universidade de São Paulo, Corredor do CRUSP, Conjunto Residencial da USP, Butantã, São P",
+    "sim_score": 1.0,
+    "fonte": "nominatim"
+  },
+  "nom:paulista:são paulo": {
+    "lat": -23.5568602,
+    "lon": -46.6614121,
+    "display_name": "Avenida Paulista, Consolação, São Paulo, Região Sudeste, 01414-000, Brasil",
+    "sim_score": 1.0,
+    "fonte": "nominatim"
+  },
+  "nom:aeroporto guarulhos:são paulo": {
+    "lat": -23.437859,
+    "lon": -46.4805562,
+    "display_name": "Aeroporto Internacional Governador André Franco Montoro, Rua Ipacaeta, Presidente Dutra, Distrito de Jardim Presidente D",
+    "sim_score": 1.0,
+    "fonte": "nominatim"
+  },
+  "nom:faria lima:são paulo": {
+    "lat": -23.5672551,
+    "lon": -46.6939585,
+    "display_name": "Faria Lima, Avenida Brigadeiro Faria Lima, Pinheiros, São Paulo, Região Sudeste, 05426-200, Brasil",
+    "sim_score": 1.0,
+    "fonte": "nominatim"
+  }
+}
